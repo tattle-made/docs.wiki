@@ -2,7 +2,7 @@ The following individuals are responsible for enforcing the [Code of Conduct](ht
 
 * Denny George
 * Kruttika Nadig
-* Tarunima Prabhakar
 * Swair Shah
+* Tarunima Prabhakar
 
 Long term contributors can be nominated/elected to serve as community leaders. 
