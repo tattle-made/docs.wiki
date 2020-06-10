@@ -1,4 +1,4 @@
-If you want to join, or have questions for any of these groups you can reach out to the individuals mentioned here directly on Slack. 
+If you want to join or have questions for any of these groups you can reach out to the individuals mentioned as Point of Contact (POC) on Slack or raise a [GitHub Issue](https://github.com/tattle-made/docs/issues) stating your group on interest. In case a group doesn't have an explicit POC, any of the group members may be contacted. 
 
 ## Data Collection
 ### ShareChat
@@ -28,11 +28,11 @@ If you want to join, or have questions for any of these groups you can reach out
 ## Research Streams
 ### Assessing Content Relevancy
 * Anushree Gupta
-* [Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
+* **POC**:[Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
 
 ### Strategic Presentation of Content
 * Saumya Gupta
-* [Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
+* **POC**:[Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
 
 ### Engaging Every-Day Chat App Users in Verification
 * [Denny George](https://github.com/orgs/tattle-made/people/dennyabrain)
@@ -45,8 +45,8 @@ If you want to join, or have questions for any of these groups you can reach out
 * [Denny George](https://github.com/orgs/tattle-made/people/dennyabrain)
 
 ### Android Mobile Development
-* [Denny George](https://github.com/orgs/tattle-made/people/dennyabrain)
-* Harman
+* **POC**:[Denny George](https://github.com/orgs/tattle-made/people/dennyabrain)
+* [Harman](https://github.com/orgs/tattle-made/people/harman25)
 
 ### DevOps
 * [Denny George](https://github.com/orgs/tattle-made/people/dennyabrain)
