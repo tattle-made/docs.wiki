@@ -1,4 +1,4 @@
-The following individuals are responsible for enforcing the [Code of Conduct](https://github.com/tattle-made/docs/edit/master/CommunityGuidelines.md):
+The following individuals are responsible for enforcing the [Code of Conduct](https://github.com/tattle-made/docs/edit/master/CODEOFCONDUCT.md):
 
 * Denny George
 * Kruttika Nadig
