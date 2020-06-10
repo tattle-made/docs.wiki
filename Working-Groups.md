@@ -1,4 +1,4 @@
-If you want to join or have questions for any of these groups you can reach out to the individuals mentioned as Point of Contact (POC) on Slack or raise a [GitHub Issue](https://github.com/tattle-made/docs/issues) stating your group on interest. In case a group doesn't have an explicit POC, any of the group members may be contacted. 
+If you want to join or have questions for any of these groups you can reach out to the individuals mentioned as Point of Contact (POC) on Slack or raise a [GitHub Issue](https://github.com/tattle-made/docs/issues). In case a group doesn't have an explicit POC, any of the group members may be contacted. 
 
 ## Data Collection
 ### ShareChat
