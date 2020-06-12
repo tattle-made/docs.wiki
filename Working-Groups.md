@@ -14,7 +14,7 @@ The [sharechat-scraper](https://github.com/tattle-made/sharechat-scraper) reposi
 ## Data Science
 ### Content Relevance Pipeline
 * [Kruttika Nadig](https://github.com/orgs/tattle-made/people/kruttikanadig)  
-Archiving relevant content is a two-step process. The first step is data collection from various sources. The second is identifying potential misinformation in the content. We are experimenting with various approaches to identify incoming content that is more relevant i.e. more likely to contain misinformation.
+Archiving relevant content is a two-step process. The first step is data collection from various sources. The second is identifying potential misinformation in the data. We are [experimenting](https://github.com/tattle-made/content-relevance) with various approaches to this end.
 
 ### Multi-Lingual Search
 * [Swair Shah](https://github.com/orgs/tattle-made/people/swairshah)
