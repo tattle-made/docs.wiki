@@ -3,7 +3,7 @@ If you want to join or have questions for any of these groups you can reach out 
 ## Data Collection
 ### ShareChat
 * [Kruttika Nadig](https://github.com/orgs/tattle-made/people/kruttikanadig)  
-The [sharechat-scraper repository](https://github.com/tattle-made/sharechat-scraper) contains code and detailed documentation for scraping public content from Sharechat, a popular multilingual Indian social network. Read about Tattle's motivations for scraping Sharechat [on the blog]](https://blog.tattle.co.in/archiving-data-from-sharechat/)
+The [sharechat-scraper](https://github.com/tattle-made/sharechat-scraper) repository contains code and documentation for scraping public content from Sharechat, a popular multilingual Indian social network. Read about our motivations for scraping Sharechat [on the blog]](https://blog.tattle.co.in/archiving-data-from-sharechat/)
 
 ### WhatsApp
 * [Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
@@ -14,8 +14,7 @@ The [sharechat-scraper repository](https://github.com/tattle-made/sharechat-scra
 ## Data Science
 ### Content Relevance Pipeline
 * [Kruttika Nadig](https://github.com/orgs/tattle-made/people/kruttikanadig)  
-Archiving relevant content is a two-step process. The first step is data collection from various sources. The second step is identifying potential misinformation in the content.
-
+Archiving relevant content is a two-step process. The first step is data collection from various sources. The second is identifying potential misinformation in the content. We are experimenting with various approaches to identify incoming content that is more relevant i.e. more likely to contain misinformation.
 
 ### Multi-Lingual Search
 * [Swair Shah](https://github.com/orgs/tattle-made/people/swairshah)
