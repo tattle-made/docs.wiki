@@ -3,7 +3,7 @@ If you want to join or have questions for any of these groups you can reach out 
 ## Data Collection
 ### ShareChat
 * [Kruttika Nadig](https://github.com/orgs/tattle-made/people/kruttikanadig)  
-The [sharechat-scraper](https://github.com/tattle-made/sharechat-scraper) repository contains code and documentation for scraping public content from Sharechat, a popular multilingual Indian social network. Read about our motivations for scraping Sharechat [on the blog]](https://blog.tattle.co.in/archiving-data-from-sharechat/)
+The [sharechat-scraper](https://github.com/tattle-made/sharechat-scraper) repository contains code and documentation for scraping public content from Sharechat, a popular multilingual Indian social network. Read about our motivations for scraping Sharechat [on the blog](https://blog.tattle.co.in/archiving-data-from-sharechat/)
 
 ### WhatsApp
 * [Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
