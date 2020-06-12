@@ -49,7 +49,8 @@ If you want to join or have questions for any of these groups you can reach out 
 * [Harman](https://github.com/orgs/tattle-made/people/harman25)
 
 ### DevOps
-* [Denny George](https://github.com/orgs/tattle-made/people/dennyabrain)
+We've always intended our tools and services to be selected and used in an à la carte manner. Instead of providing users with one big software suite that they must run, we build our services as small servers that do one specific job. This allows users to cherry pick what they like and only run those. Running such a flexible infrastructure reliably comes with its own DevOps challenges that we've had to solve along the way. The DevOps group can be reached out for any help in deploying our services.
 * [Yohan Matthew](https://github.com/orgs/tattle-made/people/whymath)
+* [Denny George](https://github.com/orgs/tattle-made/people/dennyabrain)
 
 
