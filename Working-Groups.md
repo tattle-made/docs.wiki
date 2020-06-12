@@ -3,7 +3,7 @@ If you want to join or have questions for any of these groups you can reach out 
 ## Data Collection
 ### ShareChat
 * [Kruttika Nadig](https://github.com/orgs/tattle-made/people/kruttikanadig)  
-Sharechat is a popular social network designed for sharing and consuming content exclusively in Indian languages. The app had over 60 million monthly active users as of April 2019, and is a rich source of publicly accessible multilingual Indian content. Much of this content is similar to what is circulated on Whatsapp groups, and like Whatsapp, Sharechat also has instances of misinformation being spread on its platform. We have been scraping publicly available data from targeted content tags on Sharechat since March 2020 (when the Covid-19 pandemic began spreading in India). This includes images, videos, text and their metadata such as views, likes, shares etc. Complete code and documentation can be found in the [sharechat-scraper repository](https://github.com/tattle-made/sharechat-scraper).
+The [sharechat-scraper repository](https://github.com/tattle-made/sharechat-scraper) contains code and detailed documentation for scraping public content from Sharechat, a popular multilingual Indian social network. Read about Tattle's motivations for scraping Sharechat [on the blog]](https://blog.tattle.co.in/archiving-data-from-sharechat/)
 
 ### WhatsApp
 * [Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
@@ -13,7 +13,9 @@ Sharechat is a popular social network designed for sharing and consuming content
 
 ## Data Science
 ### Content Relevance Pipeline
-* [Kruttika Nadig](https://github.com/orgs/tattle-made/people/kruttikanadig)
+* [Kruttika Nadig](https://github.com/orgs/tattle-made/people/kruttikanadig)  
+Archiving relevant content is a two-step process. The first step is data collection from various sources. The second step is identifying potential misinformation in the content.
+
 
 ### Multi-Lingual Search
 * [Swair Shah](https://github.com/orgs/tattle-made/people/swairshah)
