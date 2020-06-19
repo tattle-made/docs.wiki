@@ -7,8 +7,11 @@ The [sharechat-scraper](https://github.com/tattle-made/sharechat-scraper) reposi
 
 ### WhatsApp
 * [Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
+* [Denny George](https://github.com/orgs/tattle-made/people/dennyabrain)
+Tattle is collecting content that goes viral on these public WhatsApp groups. There are a number of approaches that can be used to extract content. Currently we're working on archiving content using the 'export chat' feature. [Repository Link] (https://github.com/tattle-made/whatsapp-scraper)
 
 ### Fact-Checking Sites Data
+The fact-checking sites scraper crawls IFCN certified fact checking sites. The fact-checking sites dataset is the first dataset to be opened. The [repo documentation](https://github.com/tattle-made/tattle-research) contains more details about scraping content from fact-checking sites.
 * [Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
 
 ## Data Science
@@ -31,15 +34,17 @@ Archiving relevant content is a two-step process. The first step is data collect
 ### Assessing Content Relevancy
 * Anushree Gupta
 * **POC**:[Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
+Not all content that is collected from social media should be stored (think Good morning messages!) This working group discusses what content should be stored, not be stored, data collection policy and retention policy. This group discovers questions that are relevant to the process of archiving. 
 
-### Strategic Presentation of Content
+### Strategic Presentation of Viral Content
 * Saumya Gupta
 * **POC**:[Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
+How should we open and share content from social media without amplification misinformation? This group is exploring strategies to inform the UI of the archive and search products. 
 
 ### Engaging Every-Day Chat App Users in Verification
 * [Denny George](https://github.com/orgs/tattle-made/people/dennyabrain)
 * [Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
-
+One of the use cases of Tattle's data collection and search tools is a service such as Khoj that lets users verify a specific post that they receive on a chat app or a social media platform. The specific content that a user searches for may not have been checked by a fact-checking site, or the search might fail in surfacing the relevant content. This group is going to explore ways of engaging these users in some capacity in verification.
 
 ## Software Development
 
