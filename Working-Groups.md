@@ -11,8 +11,8 @@ The [sharechat-scraper](https://github.com/tattle-made/sharechat-scraper) reposi
 Tattle is collecting content that goes viral on these public WhatsApp groups. There are a number of approaches that can be used to extract content. Currently we're working on archiving content using the 'export chat' feature. [Repository Link] (https://github.com/tattle-made/whatsapp-scraper)
 
 ### Fact-Checking Sites Data
-The fact-checking sites scraper crawls IFCN certified fact checking sites. The fact-checking sites dataset is the first dataset to be opened. The [repo documentation](https://github.com/tattle-made/tattle-research) contains more details about scraping content from fact-checking sites.
 * [Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
+The fact-checking sites scraper crawls IFCN certified fact checking sites. The fact-checking sites dataset is the first dataset to be opened. The [repo documentation](https://github.com/tattle-made/tattle-research) contains more details about scraping content from fact-checking sites.
 
 ## Data Science
 ### Content Relevance Pipeline
