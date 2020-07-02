@@ -42,7 +42,8 @@ Not all content that is collected from social media should be stored (think Good
 ### Strategic Presentation of Viral Content
 * Saumya Gupta
 * **POC**:[Tarunima Prabhakar](https://github.com/orgs/tattle-made/people/tarunima)
-How should we open and share content from social media without amplification misinformation? This group is exploring strategies to inform the UI of the archive and search products. 
+
+How should we open and share content from social media without amplifying misinformation? This group is exploring strategies to inform the UI of the archive and search products. 
 
 ### Engaging Every-Day Chat App Users in Verification
 * [Denny George](https://github.com/orgs/tattle-made/people/dennyabrain)
