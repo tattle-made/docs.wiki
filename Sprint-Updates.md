@@ -23,6 +23,7 @@
    The section of interest is the Response section that lets us respond to a user with text, image and a url of an article. We are opening up the community UI for a closed pilot. If you would like to join and be part of a community which responds to queries regarding whatsapp messages/misinformation for uncles and aunties around the country, ping us.
 
   * We have added the following illustrations in the onboarding screens for the Khoj App. They are still undergoing modifications
+
 ![onboarding_1](https://github.com/tattle-made/docs/blob/master/assets/onboarding_1.png)
 ![onboarding_2](https://github.com/tattle-made/docs/blob/master/assets/onboarding_2.png)
 
@@ -50,12 +51,15 @@
 
   **Engaging Every-Day Chat App Users in Verification**
    * We’re exploring different ways to engage users of the Khoj android app. The app now supports showing multiple type of community response. Here in the image you see a red box that we are calling the “summary_card”, that summarizes the query and response in a shareable byte. You also see a feedback section in the image that lets a user tell us if they are happy with our response.
-![khoj UI](https://github.com/tattle-made/docs/blob/master/assets/khoj_ui.png)
+
+<img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_ui.png" alt="Khoj UI" width="500">
+
 
    * Introducing Ruhi Maasi
 We have been using this stakeholder internally as a stand in for the WhatsApp user we want to get to eventually. We now have a visual representation of her that we plan to use in our product illustration
-![Ruhi Masi](https://github.com/tattle-made/docs/blob/master/assets/ruhi_massi.png)
-   
+
+<img src="https://github.com/tattle-made/docs/blob/master/assets/ruhi_massi.png" alt="Ruhi Masi" width="500">
+
   **Create a High Quality WhatsApp Dataset**
    * The WhatsApp scraper community UI now enables users to moderate scraped WhatsApp messages. This include deleting useless messages, tagging them. [Youtube Demo](https://www.youtube.com/watch?v=CE34PukkAEI)
 
