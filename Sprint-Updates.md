@@ -58,7 +58,7 @@
    * Introducing Ruhi Maasi
 We have been using this stakeholder internally as a stand in for the WhatsApp user we want to get to eventually. We now have a visual representation of her that we plan to use in our product illustration
 
-<img src="https://github.com/tattle-made/docs/blob/master/assets/ruhi_massi.png" alt="Ruhi Masi" width="500">
+<img src="https://github.com/tattle-made/docs/blob/master/assets/ruhi_massi.png" alt="Ruhi Masi" width="300">
 
   **Create a High Quality WhatsApp Dataset**
    * The WhatsApp scraper community UI now enables users to moderate scraped WhatsApp messages. This include deleting useless messages, tagging them. [Youtube Demo](https://www.youtube.com/watch?v=CE34PukkAEI)
