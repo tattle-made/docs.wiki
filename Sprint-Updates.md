@@ -1,5 +1,7 @@
 <details>
-  <summary>**Sprint Ending 7th August**</summary>
+  <summary>
+   ### Sprint Ending 7th August
+  </summary>
   
 ***
   **Stabilize Infrastructure**
