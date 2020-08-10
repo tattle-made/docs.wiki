@@ -2,7 +2,7 @@
 <details>
   <summary>Click to expand</summary>
   
-
+***
   **Stabilize Infrastructure**
    * Archive server ReplicaSet has been deployed successfully on the k8s dev cluster, with a single redis pod
    * With this, all the primary PoCs for Kubernetes are completed, and the basic streamlined deployment pipeline is in place
@@ -30,8 +30,8 @@
 ### Sprint Ending 24th July
 <details>
   <summary>Click to expand</summary>
-  
 
+***
   **Stabilize Infrastructure**
    * Kubernetest was configured to trigger from Github actions
    * Sharechat Scraper Service now gets built, uploaded, and deployed to 2 k8s replica pods on commit
