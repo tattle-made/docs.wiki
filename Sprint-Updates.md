@@ -29,8 +29,7 @@
 ***
 
 ***
-<details>
-  <summary>Sprint Ending 24th July</summary>
+### Sprint Ending 24th July
 
 ***
   **Stabilize Infrastructure**
@@ -48,11 +47,11 @@ We have been using this stakeholder internally as a stand in for the WhatsApp us
    
   **Create a High Quality WhatsApp Dataset**
    * The Whatsapp scraper community UI now enables users to moderate scraped Whatsapp messages. This include deleting useless messages, tagging them. [Youtube Demo](https://www.youtube.com/watch?v=CE34PukkAEI)
-  
+ 
+[![WhatsApp Scraper Community UI](https://img.youtube.com/vi/YCE34PukkAEI/0.jpg)](https://www.youtube.com/watch?v=CE34PukkAEI)
+
   **Build a high quality Sharechat dataset**
     * We now have over 200k unique Sharechat posts along with their metadata in our database. This includes images, videos and text from tags related to Politics, Health and Patriotism in Hindi, Marathi, Bengali and Rajasthani.
 
   **Content Relevance Pipeline**
-   * We have completed building a multimodal machine learning pipeline that can classify if a piece of multilingual multimedia is relevant to the Tattle archive with ~80% accuracy. Relevant is defined as that which could be potential misinformation or is of historical value. This will help us triage new data we collect from Whatsapp and other sources
-
-</details>
+   * We have completed building a multimodal machine learning pipeline that can classify if a piece of multilingual multimedia is relevant to the Tattle archive with ~80% accuracy. Relevant is defined as that which could be potential misinformation or is of historical value. This will help us triage new data we collect from Whatsapp and other sources.
