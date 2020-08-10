@@ -9,7 +9,7 @@
    * We’ve setup Sematex to monitor our app logs and infrastructure health. This enables us to debug deployed software in real time and builds the foundation for optimising the resources taken up by our software. 
    * Monitoring of the Sharechat Scraper has been implemented in the Sematext app
 
-![Sematext](../assets/sematext.png)
+![Sematext](https://github.com/tattle-made/docs/blob/master/assets/sematext.png)
 
   **Engaging Every-Day Chat App Users in Verification**
    * Further progress was made on the Community Response section of the app. We have great support for showing responses of the following type - text, image, url. 
@@ -60,8 +60,6 @@ We have been using this stakeholder internally as a stand in for the WhatsApp us
    
   **Create a High Quality WhatsApp Dataset**
    * The Whatsapp scraper community UI now enables users to moderate scraped Whatsapp messages. This include deleting useless messages, tagging them. [Youtube Demo](https://www.youtube.com/watch?v=CE34PukkAEI)
- 
-[![WhatsApp Scraper Community UI](https://img.youtube.com/vi/YCE34PukkAEI/0.jpg)](https://www.youtube.com/watch?v=CE34PukkAEI)
 
   **Build a high quality Sharechat dataset**
     * We now have over 200k unique Sharechat posts along with their metadata in our database. This includes images, videos and text from tags related to Politics, Health and Patriotism in Hindi, Marathi, Bengali and Rajasthani.
