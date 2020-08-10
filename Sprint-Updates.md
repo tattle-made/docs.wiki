@@ -1,6 +1,6 @@
 <details>
   <summary>
-   ### Sprint Ending 7th August
+   Sprint Ending 7th August
   </summary>
   
 ***
