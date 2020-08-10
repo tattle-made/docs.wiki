@@ -23,13 +23,13 @@
    * We have integrated duplicate detection into our scraping cron jobs and are now archiving 5k unique posts per day. We have started tracking the sources of the duplicates to help improve our scraper targeting.
    * We are storing HTML previews of the daily scraped posts for the convenience of journalists, researchers and anyone else who’d like to work with our data. These include media thumbnails and metadata in a tabular format.
 
-</details>
 
 
-***
 
 ***
 
+***
+<details>
   <summary>Sprint Ending 24th July</summary>
 
 ***
