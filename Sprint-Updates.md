@@ -9,7 +9,7 @@
    * We’ve setup Sematex to monitor our app logs and infrastructure health. This enables us to debug deployed software in real time and builds the foundation for optimising the resources taken up by our software. 
    * Monitoring of the Sharechat Scraper has been implemented in the Sematext app
 
-![Sematext](https://github.com/tattle-made/docs/blob/master/assets/sematext.png)
+![Sematext](../../master/assets/sematext.png)
 
   **Engaging Every-Day Chat App Users in Verification**
    * Further progress was made on the Community Response section of the app. We have great support for showing responses of the following type - text, image, url. 
