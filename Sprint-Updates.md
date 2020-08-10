@@ -8,13 +8,14 @@
    * We’ve setup Sematex to monitor our app logs and infrastructure health. This enables us to debug deployed software in real time and builds the foundation for optimizing the resources taken up by our software. 
    * Monitoring of the ShareChat Scraper has been implemented in the Sematext app
 
-![Sematext](https://github.com/tattle-made/docs/blob/master/assets/sematext.png){:height="50%" width="50%"}
+![Sematext](https://github.com/tattle-made/docs/blob/master/assets/sematext.png)
+<img src="https://github.com/tattle-made/docs/blob/master/assets/sematext.png" alt="alt text" width="50" height="100">
 
   **Engaging Every-Day Chat App Users in Verification**
    * Further progress was made on the Community Response section of the app. We have great support for showing responses of the following type - text, image, url. 
-![Khoj WIP](https://github.com/tattle-made/docs/blob/master/assets/khoj_wip.png){:height="50%" width="50%"}
+![Khoj WIP](https://github.com/tattle-made/docs/blob/master/assets/khoj_wip.png)
    * The query submission page underwent a visual design revamp. Usability concerns regarding the “Choose from screenshot” and “Use Recently Copied Text” persist and are up for feedback.
-![Submission](https://github.com/tattle-made/docs/blob/master/assets/submission_1.png){:height="50%" width="50%"}
+![Submission](https://github.com/tattle-made/docs/blob/master/assets/submission_1.png)
 
   * Corresponding to this is the Community UI that lets any verified member of the community answer user queries coming from khoj users. [Youtube Demo](https://youtu.be/YVrLCKNf15c)
    The section of interest is the Response section that lets us respond to a user with text, image and a url of an article. We are opening up the community UI for a closed pilot. If you would like to join and be part of a community which responds to queries regarding whatsapp messages/misinformation for uncles and aunties around the country, ping us.
