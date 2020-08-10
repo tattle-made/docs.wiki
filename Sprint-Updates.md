@@ -9,7 +9,7 @@
    * Monitoring of the ShareChat Scraper has been implemented in the Sematext app
 
 ![Sematext](https://github.com/tattle-made/docs/blob/master/assets/sematext.png)
-<img src="https://github.com/tattle-made/docs/blob/master/assets/sematext.png" alt="alt text" width="50" height="100">
+<img src="https://github.com/tattle-made/docs/blob/master/assets/sematext.png" alt="alt text" width="100">
 
   **Engaging Every-Day Chat App Users in Verification**
    * Further progress was made on the Community Response section of the app. We have great support for showing responses of the following type - text, image, url. 
