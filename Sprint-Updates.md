@@ -9,11 +9,10 @@
    * Monitoring of the ShareChat Scraper has been implemented in the Sematext app
 
 ![Sematext](https://github.com/tattle-made/docs/blob/master/assets/sematext.png?&s=50)
-<img src="https://github.com/tattle-made/docs/blob/master/assets/sematext.png" alt="alt text" width="1000">
 
   **Engaging Every-Day Chat App Users in Verification**
    * Further progress was made on the Community Response section of the app. We have great support for showing responses of the following type - text, image, url. 
-![Khoj WIP](https://github.com/tattle-made/docs/blob/master/assets/khoj_wip.png)
+<img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_wip.png" alt="Khoj WIP" width="500">
    * The query submission page underwent a visual design revamp. Usability concerns regarding the “Choose from screenshot” and “Use Recently Copied Text” persist and are up for feedback.
 ![Submission](https://github.com/tattle-made/docs/blob/master/assets/submission_1.png)
 
