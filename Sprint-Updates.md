@@ -14,7 +14,7 @@
    * Further progress was made on the Community Response section of the app. We have great support for showing responses of the following type - text, image, url. 
    * The query submission page underwent a visual design revamp. Usability concerns regarding the “Choose from screenshot” and “Use Recently Copied Text” persist and are up for feedback.
 
-  * Corresponding to this is the Community UI that lets any verified member of the community answer user queries coming from khoj users. [Youtube Demo] (https://youtu.be/YVrLCKNf15c)
+  * Corresponding to this is the Community UI that lets any verified member of the community answer user queries coming from khoj users. [Youtube Demo](https://youtu.be/YVrLCKNf15c)
    The section of interest is the Response section that lets us respond to a user with text, image and a url of an article. We are opening up the community UI for a closed pilot. If you would like to join and be part of a community which responds to queries regarding whatsapp messages/misinformation for uncles and aunties around the country, ping us.
 
   * We have added the following illustrations in the onboarding screens for the Khoj App. They are still undergoing modifications
@@ -52,7 +52,7 @@
 We have been using this stakeholder internally as a stand in for the WhatsApp user we want to get to eventually. We now have a visual representation of her that we plan to use in our product illustration
    
   **Create a High Quality WhatsApp Dataset**
-   * The Whatsapp scraper community UI now enables users to moderate scraped Whatsapp messages. This include deleting useless messages, tagging them. [Youtube Demo(https://www.youtube.com/watch?v=CE34PukkAEI)
+   * The Whatsapp scraper community UI now enables users to moderate scraped Whatsapp messages. This include deleting useless messages, tagging them. [Youtube Demo](https://www.youtube.com/watch?v=CE34PukkAEI)
   
   **Build a high quality Sharechat dataset**
     * We now have over 200k unique Sharechat posts along with their metadata in our database. This includes images, videos and text from tags related to Politics, Health and Patriotism in Hindi, Marathi, Bengali and Rajasthani.
