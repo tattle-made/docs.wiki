@@ -1,7 +1,5 @@
-<details>
-  <summary>
-   Sprint Ending 7th August
-  </summary>
+### Sprint Ending 7th August
+
   
 ***
   **Stabilize Infrastructure**
@@ -32,11 +30,7 @@
 
 ***
 
-
-
-### Sprint Ending 24th July
-<details>
-  <summary>Click to expand</summary>
+  <summary>Sprint Ending 24th July</summary>
 
 ***
   **Stabilize Infrastructure**
