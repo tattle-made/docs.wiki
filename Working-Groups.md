@@ -52,7 +52,7 @@ How should we open and share content from social media without amplifying misinf
 
 One of the use cases of Tattle's data collection and search tools is a service such as Khoj that lets users verify a specific post that they receive on a chat app or a social media platform. The specific content that a user searches for may not have been checked by a fact-checking site, or the search might fail in surfacing the relevant content. This group is going to explore ways of engaging these users in some capacity in verification.
 
-This group meets weekly via video calls on every Friday at 4 pm. Email us at admin@tattle.co.in to receive an invite to the video call.
+This group meets weekly via video calls on every Friday at 3 pm. Email us at admin@tattle.co.in to receive an invite to the video call.
 
 ## Software Development
 
