@@ -16,6 +16,9 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
 **Engaging Everyday Chat App Users in Verification**
 * We finalized our illustrations for the app. A sneak peek here : 
 
+![khoj_app_english](https://github.com/tattle-made/docs/blob/master/assets/khoj_app_english.png)
+![khoj_app_hindi](https://github.com/tattle-made/docs/blob/master/assets/khoj_app_hindi.png)
+
 <img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_app_english.png alt="Khoj english" width="500">
 <img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_app_hindi.png alt="Khoj hindi" width="500">
 
@@ -32,8 +35,8 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
   * We deployed a ‘virality scraper’ that tracks the likes, shares and views of fresh Sharechat posts from day 0 to day 5 of their lifespan and will provide insights into the life cycle of posts containing misinformation. For instance, this scraper would let us identify content that goes viral in 24 hrs.
 
  **Engaging Every-Day Chat App Users in Verification**
-    * Search plays a crucial role in reducing manual effort across different aspects of fact checking. Using Elasticsearch we are able to search across different textual fields across our app - user query, community response, metadata etc. [Youtube Demo](https://youtu.be/7v_9pEysRkU)
-    * We used [Appbaseio](https://appbase.io/) to prototype quickly and efficiently.
+* Search plays a crucial role in reducing manual effort across different aspects of fact checking. Using Elasticsearch we are able to search across different textual fields across our app - user query, community response, metadata etc. [Youtube Demo](https://youtu.be/7v_9pEysRkU)
+* We used [Appbaseio](https://appbase.io/) to prototype quickly and efficiently.
 
 ***
 
