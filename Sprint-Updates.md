@@ -6,14 +6,14 @@
 * We annotated 2000 Sharechat posts for 7 categories with moderate to excellent inter-annotator agreement. 
 * The annotated dataset will be released later along with details about the sampling strategy, categories and methodology.
 
-  **Data science**
+**Data science**
 * We have started sharing weekly data insights in the form of data visualisations on our public channels. These show evolving trends and viral content (including some viral misinformation) on Indian social media and chat apps.
 GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_insights_templates.ipynb
 
 * We worked on a simple realtime search engine that can be used to index audio, video and images. There are a spectrum of search needs in the misinformation domain but the need to identify exact duplicates of images, videos and audios and the ability to retrieve metadata associated with them forms the bulk of the challenge. We’ve fine tuned our simple search project as a standalone repo and added documentation for it here - https://github.com/tattle-made/simple-rt-search
 
 
-  **Engaging Everyday Chat App Users in Verification**
+**Engaging Everyday Chat App Users in Verification**
 * We finalized our illustrations for the app. A sneak peek here : 
 
 <img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_app_english.png alt="Khoj WIP" width="500">
