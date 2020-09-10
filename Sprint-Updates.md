@@ -16,8 +16,8 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
 **Engaging Everyday Chat App Users in Verification**
 * We finalized our illustrations for the app. A sneak peek here : 
 
-<img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_app_english.png alt="Khoj WIP" width="500">
-<img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_app_hindi.png alt="Khoj WIP" width="500">
+<img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_app_english.png alt="Khoj english" width="500">
+<img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_app_hindi.png alt="Khoj hindi" width="500">
 
 ***
 
