@@ -1,11 +1,14 @@
 
 ### Sprint Ending 4th September 2020
 
+***
   ** Build a high quality Sharechat dataset **
+
      * We annotated 2000 Sharechat posts for 7 categories with moderate to excellent inter-annotator agreement. 
      * The annotated dataset will be released later along with details about the sampling strategy, categories and methodology.
 
   ** Data science **
+
      * We have started sharing weekly data insights in the form of data visualisations on our public channels. These show evolving trends and viral content (including some viral misinformation) on Indian social media and chat apps.
 GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_insights_templates.ipynb
 
@@ -18,8 +21,13 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
 <img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_app_english.png alt="Khoj WIP" width="500">
 <img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_app_hindi.png alt="Khoj WIP" width="500">
 
+***
+
+***
 
 ### Sprint Ending 21st August 2020
+
+***
 
  ** Build a high quality Sharechat dataset **
   * We expanded the Sharechat scraper’s scope to include tag creation dates, unique tag identifiers, reported/rejected post counts and verified account status. This allows deeper analysis of temporal trends, influencer generated content and the platform’s approach to content curation within News / Politics / Health related content tags.
@@ -29,7 +37,9 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
     * Search plays a crucial role in reducing manual effort across different aspects of fact checking. Using Elasticsearch we are able to search across different textual fields across our app - user query, community response, metadata etc. [Youtube Demo](https://youtu.be/7v_9pEysRkU)
     * We used [Appbaseio](https://appbase.io/) to prototype quickly and efficiently.
 
+***
 
+***
 
 
 ### Sprint Ending 7th August 2020
