@@ -42,7 +42,8 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
 
 
 ### Sprint Ending 7th August 2020
-  
+<details>
+  <summary>Click to expand</summary>
 ***
   **Stabilize Infrastructure**
    * Archive server ReplicaSet has been deployed successfully on the k8s dev cluster, with a single redis pod
@@ -77,12 +78,14 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
    * We have integrated duplicate detection into our scraping cron jobs and are now archiving 5k unique posts per day. We have started tracking the sources of the duplicates to help improve our scraper targeting.
    * We are storing HTML previews of the daily scraped posts for the convenience of journalists, researchers and anyone else who’d like to work with our data. These include media thumbnails and metadata in a tabular format.
 
+</details>
 
 ***
 
 ***
 ### Sprint Ending 24th July 2020
-
+<details>
+  <summary>Click to expand</summary>
 ***
   **Stabilize Infrastructure**
    * Kubernetes was configured to trigger from Github actions
@@ -111,3 +114,5 @@ We have been using this stakeholder internally as a stand in for the WhatsApp us
 
   **Content Relevance Pipeline**
    * We have completed building a multimodal machine learning pipeline that can classify if a piece of multilingual multimedia is relevant to the Tattle archive with ~80% accuracy. Relevant is defined as that which could be potential misinformation or is of historical value. This will help us triage new data we collect from WhatsApp and other sources.
+
+</details>
