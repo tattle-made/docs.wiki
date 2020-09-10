@@ -22,6 +22,9 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
 <img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_app_english.png alt="Khoj english" width="500">
 <img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_app_hindi.png alt="Khoj hindi" width="500">
 
+<img src="https://github.com/tattle-made/docs/blob/master/assets/submission_1.png" alt="Submission" width="500">
+
+
 ***
 
 ***
