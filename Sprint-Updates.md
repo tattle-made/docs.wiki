@@ -4,10 +4,10 @@
 ***
   **Build a high quality Sharechat dataset**
 
-     *We annotated 2000 Sharechat posts for 7 categories with moderate to excellent inter-annotator agreement. 
-     *The annotated dataset will be released later along with details about the sampling strategy, categories and methodology.
+     * We annotated 2000 Sharechat posts for 7 categories with moderate to excellent inter-annotator agreement. 
+     * The annotated dataset will be released later along with details about the sampling strategy, categories and methodology.
 
-  ** Data science **
+  **Data science**
 
      * We have started sharing weekly data insights in the form of data visualisations on our public channels. These show evolving trends and viral content (including some viral misinformation) on Indian social media and chat apps.
 GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_insights_templates.ipynb
@@ -15,7 +15,7 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
      * We worked on a simple realtime search engine that can be used to index audio, video and images. There are a spectrum of search needs in the misinformation domain but the need to identify exact duplicates of images, videos and audios and the ability to retrieve metadata associated with them forms the bulk of the challenge. We’ve fine tuned our simple search project as a standalone repo and added documentation for it here - https://github.com/tattle-made/simple-rt-search
 
 
-  ** Engaging Everyday Chat App Users in Verification **
+  **Engaging Everyday Chat App Users in Verification**
      * We finalized our illustrations for the app. A sneak peek here : 
 
 <img src="https://github.com/tattle-made/docs/blob/master/assets/khoj_app_english.png alt="Khoj WIP" width="500">
@@ -29,11 +29,11 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
 
 ***
 
- ** Build a high quality Sharechat dataset **
+ **Build a high quality Sharechat dataset**
   * We expanded the Sharechat scraper’s scope to include tag creation dates, unique tag identifiers, reported/rejected post counts and verified account status. This allows deeper analysis of temporal trends, influencer generated content and the platform’s approach to content curation within News / Politics / Health related content tags.
   * We deployed a ‘virality scraper’ that tracks the likes, shares and views of fresh Sharechat posts from day 0 to day 5 of their lifespan and will provide insights into the life cycle of posts containing misinformation. For instance, this scraper would let us identify content that goes viral in 24 hrs.
 
- ** Engaging Every-Day Chat App Users in Verification **
+ **Engaging Every-Day Chat App Users in Verification**
     * Search plays a crucial role in reducing manual effort across different aspects of fact checking. Using Elasticsearch we are able to search across different textual fields across our app - user query, community response, metadata etc. [Youtube Demo](https://youtu.be/7v_9pEysRkU)
     * We used [Appbaseio](https://appbase.io/) to prototype quickly and efficiently.
 
