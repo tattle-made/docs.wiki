@@ -2,10 +2,10 @@
 ### Sprint Ending 4th September 2020
 
 ***
-  ** Build a high quality Sharechat dataset **
+  **Build a high quality Sharechat dataset**
 
-     * We annotated 2000 Sharechat posts for 7 categories with moderate to excellent inter-annotator agreement. 
-     * The annotated dataset will be released later along with details about the sampling strategy, categories and methodology.
+     *We annotated 2000 Sharechat posts for 7 categories with moderate to excellent inter-annotator agreement. 
+     *The annotated dataset will be released later along with details about the sampling strategy, categories and methodology.
 
   ** Data science **
 
