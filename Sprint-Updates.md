@@ -1,3 +1,24 @@
+### Sprint Ending 27th September 2020
+
+**Infrastructure**
+* We incorporated AWS ALB Ingress Controller (https://kubernetes-sigs.github.io/aws-alb-ingress-controller/guide/ingress/annotation/) for routing traffic to our services via a single AWS Application LoadBalancer. 
+We were using a single LoadBalancer per service earlier and are hoping this optimization will cut costs.
+Search
+* We created manifest files for our real time search engine so that we could deploy it to our Kubernetes cluster. We will be uploading them to Github shortly after removing the confidential fields.
+Installed RabbitMQ into our cluster vial Helm Charts and created a custom service to expose its Web Management UI
+* Committed scripts to index images and videos from our database into our simple real time search engine. This will allow exact image / video search for media that has circulated on social networks. The search will also return information about the matched media’s source - https://github.com/tattle-made/simple-rt-search/tree/development 
+
+**Whatsapp Scraper**
+* We incorporated Service Accounts into our Whatsapp Scraper. This makes it easy for others to archive whatsapp groups that they are part of. Once someone exports the chat from a whatsapp group to their google drive, they can then share that folder with our service account’s email id. This will enable our bot to scrape the data and archive it. Email us at admin@tattle.co.in us if you are part of any whatsapp group whose content you wish to archive.
+
+**Data science**
+* Launched an interactive dashboard for exploring themes in factchecking articles we scrape each week - https://services.tattle.co.in/khoj/dashboard 
+* Began testing and tuning our multimodal content relevance classifier on a dataset of 2000 Hindi social media posts that we annotated in-house
+
+**FOSS contributions**
+* Shoutout to @duggalsu for fixing a bug in one of our social media scrapers that was causing ‘reposted’ media to be saved incorrectly
+
+***
 
 ### Sprint Ending 4th September 2020
 
