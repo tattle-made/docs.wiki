@@ -1,4 +1,4 @@
-## Oct 26 - Nov 8
+## Spring Ending Nov 8 2020
 
 <details>
   <summary>Click to expand</summary>
@@ -16,6 +16,10 @@
 ### Engaging Everyday Chat App Users 
 
 * Recruit 3 users (7 more pending) for the Khoj Pilot Study. All users are in the demographic of 40-60 year old women. 
+
+<img src="https://github.com/tattle-made/docs/blob/master/assets/ad_eng_v0.1.png" alt="Khoj Ad english" width="300">
+<img src="https://github.com/tattle-made/docs/blob/master/assets/ad_hin_v0.1.png" alt="Khoj Ad english" width="300">
+
 * Created whatsapp sharing friendly images. 
 * Created a Draft of the Guiding Document for the pilot 
 
@@ -25,7 +29,7 @@
 
 ***
 
-## Oct 12 - Oct 26
+## Sprint Ending Oct 26 2020
 <details>
   <summary>Click to expand</summary>
 ***
@@ -50,7 +54,7 @@
 
 ***
 
-## Sept 28 - Oct 11
+## Sprint Ending Oct 11 2020
 <details>
   <summary>Click to expand</summary>
 ***
@@ -112,7 +116,7 @@ Installed RabbitMQ into our cluster vial Helm Charts and created a custom servic
 
 ***
 
-### Sprint Ending 4th September 2020
+## Sprint Ending 4th September 2020
 <details>
   <summary>Click to expand</summary>
 
@@ -141,7 +145,7 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
 
 ***
 
-### Sprint Ending 21st August 2020
+## Sprint Ending 21st August 2020
 <details>
   <summary>Click to expand</summary>
 ***
@@ -161,10 +165,12 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
 ***
 
 
-### Sprint Ending 7th August 2020
+## Sprint Ending 7th August 2020
 <details>
   <summary>Click to expand</summary>
+
 ***
+
   **Stabilize Infrastructure**
    * Archive server ReplicaSet has been deployed successfully on the k8s dev cluster, with a single redis pod
    * With this, all the primary PoCs for Kubernetes are completed, and the basic streamlined deployment pipeline is in place
@@ -203,10 +209,12 @@ GitHub commit - https://github.com/tattle-made/data-experiments/blob/master/eda_
 ***
 
 ***
-### Sprint Ending 24th July 2020
+## Sprint Ending 24th July 2020
 <details>
   <summary>Click to expand</summary>
+
 ***
+
   **Stabilize Infrastructure**
    * Kubernetes was configured to trigger from Github actions
    * Sharechat Scraper Service now gets built, uploaded, and deployed to 2 k8s replica pods on commit
