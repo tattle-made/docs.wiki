@@ -1,8 +1,6 @@
 ## Spring Ending Nov 8 2020
 
-<details>
-  <summary>Click to expand</summary>
-***
+
 
 ### Search
 
@@ -23,17 +21,11 @@
 * Created whatsapp sharing friendly images. 
 * Created a Draft of the Guiding Document for the pilot 
 
-</details>
-
 ***
 
 ***
 
 ## Sprint Ending Oct 26 2020
-<details>
-  <summary>Click to expand</summary>
-***
-
 
 ### Search
 
@@ -47,8 +39,6 @@
 ### Engaging Everyday Chat App Users 
 
 * Brainstormed ideas with the team to understand everyone’s ideas about what the scope of the Khoj Pilot with 40-60 year old users should be. Defined categories of behavioural nudges that would be effective with our demographic to slow down the spread of misinformation 
-
-</details>
 
 ***
 
