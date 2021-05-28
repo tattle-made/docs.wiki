@@ -1,27 +1,18 @@
 ## April 15 to May 28
 
 ### Realtime Collaborative Annotation Engine :
-
 We improved upon our barebones annotation web UI. This time we added support for multiple people to work on a project simultaneously and annotate media posts. Since different teams might have different metadata they want to annotate on an image, this new engine provides the flexibility to define the annotation form schema dynamically. Source code :  [tattle-made/collaborative-media-annotator](https://github.com/tattle-made/collaborative-media-annotator) 
 
-### Web scraping workshop
-
-We conducted a workshop introducing web scraping to beginners. It was done as part of the dra.ft festival of e-literature. We introduced participants to web programming, DOM structure, dev tools on chrome, python, pyquery and repl.it. Video recording of the workshop can be found here [Crawling the Web for Poetry](https://hasgeek.com/ajaibghar/scraping-workshop/)
-
 ### Supporting dra.ft members with datasets
-
-We queried our fact check article datasets and created custom subsets containing articles of certain thems. These were made available to members of the dra.ft festival. 
+We queried our fact check article datasets and created custom subsets containing articles of certain themes. These were made available to members of the dra.ft festival. 
 
 ### Search Server optimizations
-
-As we tacked on one feature after another on our search engine, its grown to become quite huge in terms of its storage and memory requirements. We've been digging deep into our dependency tree and docker layers to find ways to reduce the cost of developing, iterating and running this server. We will try to document this in a blog post later on. 
+As we tacked on one feature after another on our search engine, it has grown to become big in terms of its storage and memory requirements. We've been digging deep into our dependency tree and docker layers to find ways to reduce the cost of developing, iterating and running this server. We will try to document this in a blog post later on. 
 
 ### Data Collection from WhatsApp:
-
 We started Collecting Data from twenty Covid Relief groups on WhatsApp. The goal is to do a small scale study on the types of conversations happening around corona on WhatsApp during the second wave of the pandemic in India.
 
 ### Vaccine Hesitancy Article:
-
 We parsed through fact checks on vaccines and created a short report on vaccine hesitancy: [Tattle - Tattle](https://tattle.co.in/articles/vaccine-hesitancy/)
 
 ---
@@ -131,7 +122,7 @@ We parsed through fact checks on vaccines and created a short report on vaccine 
 
 ***
 
-## Spring Ending Nov 8 2020
+## Sprint Ending Nov 8 2020
 <details>
   <summary>Click to expand</summary>
 ***
