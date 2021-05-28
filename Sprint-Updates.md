@@ -13,7 +13,7 @@ As we tacked on one feature after another on our search engine, it has grown to 
 We started Collecting Data from twenty Covid Relief groups on WhatsApp. The goal is to do a small scale study on the types of conversations happening around corona on WhatsApp during the second wave of the pandemic in India.
 
 ### Vaccine Hesitancy Article:
-We parsed through fact checks on vaccines and created a short report on vaccine hesitancy: [Tattle - Tattle](https://tattle.co.in/articles/vaccine-hesitancy/)
+We parsed through fact checks on vaccines and created a short report on vaccine hesitancy: https://tattle.co.in/articles/vaccine-hesitancy/
 
 ---
 
@@ -32,7 +32,8 @@ We parsed through fact checks on vaccines and created a short report on vaccine 
 
 ### Fact Check Article Dashboard 
 
-* Refactored the dashboard code to make adding weekly data easier. - Added CI/CD workflow using Github actions to make production deploy automated
+* Refactored the dashboard code to make adding weekly data easier. 
+* Added CI/CD workflow using Github actions to make production deploy automated
 
 ### Scrapers
 
