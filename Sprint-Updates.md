@@ -1,6 +1,140 @@
+## April 15 to May 28
+
+### Realtime Collaborative Annotation Engine :
+
+We improved upon our barebones annotation web UI. This time we added support for multiple people to work on a project simultaneously and annotate media posts. Since different teams might have different metadata they want to annotate on an image, this new engine provides the flexibility to define the annotation form schema dynamically. Source code :  [tattle-made/collaborative-media-annotator](https://github.com/tattle-made/collaborative-media-annotator) 
+
+### Web scraping workshop
+
+We conducted a workshop introducing web scraping to beginners. It was done as part of the dra.ft festival of e-literature. We introduced participants to web programming, DOM structure, dev tools on chrome, python, pyquery and repl.it. Video recording of the workshop can be found here [Crawling the Web for Poetry](https://hasgeek.com/ajaibghar/scraping-workshop/)
+
+### Supporting dra.ft members with datasets
+
+We queried our fact check article datasets and created custom subsets containing articles of certain thems. These were made available to members of the dra.ft festival. 
+
+### Search Server optimizations
+
+As we tacked on one feature after another on our search engine, its grown to become quite huge in terms of its storage and memory requirements. We've been digging deep into our dependency tree and docker layers to find ways to reduce the cost of developing, iterating and running this server. We will try to document this in a blog post later on. 
+
+### Data Collection from WhatsApp:
+
+We started Collecting Data from twenty Covid Relief groups on WhatsApp. The goal is to do a small scale study on the types of conversations happening around corona on WhatsApp during the second wave of the pandemic in India.
+
+### Vaccine Hesitancy Article:
+
+We parsed through fact checks on vaccines and created a short report on vaccine hesitancy: [Tattle - Tattle](https://tattle.co.in/articles/vaccine-hesitancy/)
+
+---
+
+---
+
+## Sprint March 15 2021 to April 15 2021
+
+### Kosh 
+
+* Opened up the archive for a semi open beta for interested researchers to sign up and try out the platform for giving feedback
+* Shared early access with the folks working at [https://dra-ft.site](https://dra-ft.site) [https://instagram.com/dra_ft_/](https://instagram.com/dra_ft_/). A Walkthrough is part of this webinar. Scrub to 16:45 [https://youtube.com/watch?v=_Z0LT3EozQ4](https://youtube.com/watch?v=_Z0LT3EozQ4)
+
+### Privacy and Security Audit 
+
+* Signed off on privacy policy and security policy documents with our partner organisation to lay the foundation for implementing workflows and processes to prevent or mitigate any privacy or security related incidents.
+
+### Fact Check Article Dashboard 
+
+* Refactored the dashboard code to make adding weekly data easier. - Added CI/CD workflow using Github actions to make production deploy automated
+
+### Scrapers
+
+* Updated scraper runs to reflect latest IFCN certification status - [https://github.com/tattle-made/tattle-research/blob/master/factchecking_sites_status.md](https://github.com/tattle-made/tattle-research/blob/master/factchecking_sites_status.md) 
+* Added scrapers for Digiteye and Newsmeter
+* Amended WhatsApp Scraper to accommodate lag in exported files. 
+
+
+---
+
+---
+
+## Sprint Jan 1, 2021 to Jan 30 2021
+<details>
+  <summary>Click to expand</summary>
+***
+
+### Scrapers
+
+* WhatsApp Scraper Tested and pushed WhatsApp Scraper [https://github.com/tattle-made/whatsapp-scraper/tree/master/python_scraper…](https://github.com/tattle-made/whatsapp-scraper/tree/master/python_scraper…) This is a handy tool for anyone who wants to archive their WhatsApp group content. It consolidates exported WhatsApp chats into one database.
+  * Features tested: - deduplication across multiple exports of the same group. - manage time difference across multiple exports using correlation. - anonymize phone numbers and group names.
+* Restructured fact checking sites scraper, thanks to [@su__deep](https://twitter.com/su__deep)
+
+  We discovered that our fact checking article scraper was missing articles from some domain. We took that opportunity to update the way we structure our Scrapers.
+  * The proposal for which can be seen here - [https://github.com/tattle-made/tattle-research/issues/10…](https://github.com/tattle-made/tattle-research/issues/10…) We think this structure extends to all kinds of scraping. If you are into data scraping or have improvements to suggest, please reply to the issue
+
+### DataScience
+
+*  Participated in the SEMEVAL 2021 TASK 6 ON "DETECTION OF PERSUASION TECHNIQUES IN TEXTS AND IMAGES [https://propaganda.math.unipd.it/semeval2021task6/https://twitter.com/_proppy_](https://propaganda.math.unipd.it/semeval2021task6/https://twitter.com/_proppy_)
+  * Submitted results to the development and test set for the challenge for the following 3 tasks.
+  * Given memes - \
+    1\.  Classified memes with propaganda techniques given only meme text 
+
+    2\. Classified memes with propaganda technique and identified the matching span of text using only meme text 
+
+    3\. Classified propaganda in memes using both meme image and accompanying text
+  * This collaboration happened organically between Yohan, [@su__deep](https://twitter.com/su__deep) and [@KruttikaNadig](https://twitter.com/KruttikaNadig) on our slack group and we are very excited to see how this plays out.
+* Improvement to multi-lingual search Replaced word2vec word embeddings with a pre trained Sentence Transformer Embeddings ([https://sbert.net/index.html](https://sbert.net/index.html))
+* This pretrained model helps generate a vector representation of input text in Indian languages like Hindi, Bengali, Gujarati, Marathi, Tamil, Malayalam etc. Full list can be found here [https://sbert.net/docs/pretrained_models.html…](https://sbert.net/docs/pretrained_models.html…) This helps us improve our multi lingual search capabilities.
+
+### Infrastructure 
+
+* We've been optimizing our infrastructure costs by trying to take advantage of kubernetes features. One such optimization came in the form of the elastic search operator that helped us host elastic search in our own cluster and not use 3rd party managed offerings.
+
+</details>
+---
+
+---
+
+## Sprint ending Dec 4 2020
+<details>
+  <summary>Click to expand</summary>
+***
+
+
+### Engaging Everyday Chat App Users: 
+
+* Recruited more users for the Khoj pilot 
+* Continued forwarding existing fact checks to their queries and shared a digest of curated fact checking articles every other day.
+
+### Search
+
+* Implemented Kubernetes volume to persistently store word2vec vectors in our infrastructure 
+* Deploy Tattle Search and ElasticSearch cluster in our Kubernetes Cluster
+
+### Data Science
+
+* Wrote a script to enhance our weekly data analysis that will cluster all the duplicate/near-duplicate images scraped during that week - [tattle-made/data-experiments](https://t.co/l0dyVwiIIt?amp=1)
+* Trained an XGBoost claims detection model on our annotated social media dataset with nearly 80% cross-fold validation accuracy - [tattle-made/content-relevance](https://t.co/f2KCebQiha?amp=1)
+* Modified our 'Themes in Factchecking Articles' dashboard generation script to store the English translations of article headlines in our database as we generate them - [tattle-made/data-experiments](https://t.co/e4Ml2sfXuW?amp=1)
+* This will allow for better data analysis as the Indian language factchecking articles in Tattle's archive will become searchable with English queries
+
+### Research
+
+* Submitted a collaborative data annotation activity proposal to Mozfest
+
+### Infrastructure
+
+* Created a helper module for our various services to connect to their respective Mongo database with one line of code - [https://github.com/tattle-made/sharechat-scraper/blob/master/db_config.py](https://github.com/tattle-made/sharechat-scraper/blob/master/db_config.py)
+* This is part of our plan to have a common set of helper modules and functions for our web scrapers, search engines and WhatsApp chat archiver
+* Did a proof of concept for complex data routing with RabbitMQ, which sends different data from Pandas dataframes to different queues and consumers based on routing keys for each type of data - [tattle-made/pipelines](https://github.com/tattle-made/pipelines/tree/development/examples)
+
+</details>
+
+
+***
+
+***
+
 ## Spring Ending Nov 8 2020
-
-
+<details>
+  <summary>Click to expand</summary>
+***
 
 ### Search
 
@@ -21,11 +155,16 @@
 * Created whatsapp sharing friendly images. 
 * Created a Draft of the Guiding Document for the pilot 
 
+</details>
+
 ***
 
 ***
 
 ## Sprint Ending Oct 26 2020
+<details>
+  <summary>Click to expand</summary>
+***
 
 ### Search
 
@@ -39,6 +178,8 @@
 ### Engaging Everyday Chat App Users 
 
 * Brainstormed ideas with the team to understand everyone’s ideas about what the scope of the Khoj Pilot with 40-60 year old users should be. Defined categories of behavioural nudges that would be effective with our demographic to slow down the spread of misinformation 
+
+</details>
 
 ***
 
