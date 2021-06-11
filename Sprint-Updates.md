@@ -1,3 +1,23 @@
+## May 31 to June 11
+
+### Search Server
+
+Created an API endpoint to index media by sending files directly to our search server as opposed to doing this via a S3 bucket. This substantially reduced the indexing latency. Blog post detailing this to follow  soon.
+
+### Data Collection
+
+We continued data collection from public Covid relief groups on whatsapp, that we joined in late April. 
+
+### Data vizualization exploration
+
+Building on the work we did here, we spent time exploring ways to visualize clusters of large number of image data using algorithms like t-sne and data vizualization libraries like d3.js
+
+
+---
+
+---
+
+
 ## April 15 to May 28
 
 ### Realtime Collaborative Annotation Engine :
@@ -21,6 +41,10 @@ We parsed through fact checks on vaccines and created a short report on vaccine 
 
 ## Sprint March 15 2021 to April 15 2021
 
+<details>
+  <summary>Click to expand</summary>
+***
+
 ### Kosh 
 
 * Opened up the archive for a semi open beta for interested researchers to sign up and try out the platform for giving feedback
@@ -41,6 +65,7 @@ We parsed through fact checks on vaccines and created a short report on vaccine 
 * Added scrapers for Digiteye and Newsmeter
 * Amended WhatsApp Scraper to accommodate lag in exported files. 
 
+</details>
 
 ---
 
