@@ -18,19 +18,19 @@
 ---
 
 
-## May 31 to June 11
+## May 31 to June 11 2021
 
 ### Search Server
 
-Created an API endpoint to index media by sending files directly to our search server as opposed to doing this via a S3 bucket. This substantially reduced the indexing latency. Blog post detailing this to follow  soon.
+* Created an API endpoint to index media by sending files directly to our search server as opposed to doing this via a S3 bucket. This substantially reduced the indexing latency. Blog post detailing this to follow  soon.
 
 ### Data Collection
 
-We continued data collection from public Covid relief groups on whatsapp, that we joined in late April. 
+* We continued data collection from public Covid relief groups on whatsapp, that we joined in late April. 
 
 ### Data vizualization exploration
 
-Building on the work we did here, we spent time exploring ways to visualize clusters of large number of image data using algorithms like t-sne and data vizualization libraries like d3.js
+* Building on the work we did here, we spent time exploring ways to visualize clusters of large number of image data using algorithms like t-sne and data vizualization libraries like d3.js
 
 
 ---
@@ -44,19 +44,19 @@ Building on the work we did here, we spent time exploring ways to visualize clus
 ***
 
 ### Realtime Collaborative Annotation Engine :
-We improved upon our barebones annotation web UI. This time we added support for multiple people to work on a project simultaneously and annotate media posts. Since different teams might have different metadata they want to annotate on an image, this new engine provides the flexibility to define the annotation form schema dynamically. Source code :  [tattle-made/collaborative-media-annotator](https://github.com/tattle-made/collaborative-media-annotator) 
+* We improved upon our barebones annotation web UI. This time we added support for multiple people to work on a project simultaneously and annotate media posts. Since different teams might have different metadata they want to annotate on an image, this new engine provides the flexibility to define the annotation form schema dynamically. Source code :  [tattle-made/collaborative-media-annotator](https://github.com/tattle-made/collaborative-media-annotator) 
 
 ### Supporting dra.ft members with datasets
-We queried our fact check article datasets and created custom subsets containing articles of certain themes. These were made available to members of the dra.ft festival. 
+* We queried our fact check article datasets and created custom subsets containing articles of certain themes. These were made available to members of the dra.ft festival. 
 
 ### Search Server optimizations
-As we tacked on one feature after another on our search engine, it has grown to become big in terms of its storage and memory requirements. We've been digging deep into our dependency tree and docker layers to find ways to reduce the cost of developing, iterating and running this server. We will try to document this in a blog post later on. 
+* As we tacked on one feature after another on our search engine, it has grown to become big in terms of its storage and memory requirements. We've been digging deep into our dependency tree and docker layers to find ways to reduce the cost of developing, iterating and running this server. We will try to document this in a blog post later on. 
 
 ### Data Collection from WhatsApp:
-We started Collecting Data from twenty Covid Relief groups on WhatsApp. The goal is to do a small scale study on the types of conversations happening around corona on WhatsApp during the second wave of the pandemic in India.
+* We started Collecting Data from twenty Covid Relief groups on WhatsApp. The goal is to do a small scale study on the types of conversations happening around corona on WhatsApp during the second wave of the pandemic in India.
 
 ### Vaccine Hesitancy Article:
-We parsed through fact checks on vaccines and created a short report on vaccine hesitancy: https://tattle.co.in/articles/vaccine-hesitancy/
+* We parsed through fact checks on vaccines and created a short report on vaccine hesitancy: https://tattle.co.in/articles/vaccine-hesitancy/
 
 </details>
 
