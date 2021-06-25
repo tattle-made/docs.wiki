@@ -1,3 +1,23 @@
+## June 11 to June 25 2021
+
+### Website Tweaks
+
+* Fixed website links. Updated privacy policy. Addressed certain open issues like this, this and this.
+
+### Search Service Optimizations
+* Refactored the source code to separate out reusable chunks of code meant to deal with different media types - text, images and videos.
+
+### Data Collection from Messaging App
+* We wrapped up a small scale 2 month data collection exercise. With the goal to learn more about the kinds of conversations happening around the second wave of Corona in India, we joined 20 public messaging groups and collected media from them. We'll share observations from this exercise in a forthcoming report.
+
+* Experimented with ML based and other image processing approaches to anonymise social media content for more ethical reporting on chat apps. 
+
+
+---
+
+---
+
+
 ## May 31 to June 11
 
 ### Search Server
@@ -19,6 +39,9 @@ Building on the work we did here, we spent time exploring ways to visualize clus
 
 
 ## April 15 to May 28
+<details>
+  <summary>Click to expand</summary>
+***
 
 ### Realtime Collaborative Annotation Engine :
 We improved upon our barebones annotation web UI. This time we added support for multiple people to work on a project simultaneously and annotate media posts. Since different teams might have different metadata they want to annotate on an image, this new engine provides the flexibility to define the annotation form schema dynamically. Source code :  [tattle-made/collaborative-media-annotator](https://github.com/tattle-made/collaborative-media-annotator) 
@@ -34,6 +57,8 @@ We started Collecting Data from twenty Covid Relief groups on WhatsApp. The goal
 
 ### Vaccine Hesitancy Article:
 We parsed through fact checks on vaccines and created a short report on vaccine hesitancy: https://tattle.co.in/articles/vaccine-hesitancy/
+
+</details>
 
 ---
 
