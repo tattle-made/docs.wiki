@@ -23,7 +23,9 @@ Screenshots from the Work in Progress visualisations here:
 
 ![T-Sne Viz](https://github.com/tattle-made/docs/blob/master/assets/collage.png)
 
+---
 
+---
 
 ## June 11 to June 25 2021
 
@@ -46,6 +48,9 @@ Screenshots from the Work in Progress visualisations here:
 
 
 ## May 31 to June 11 2021
+<details>
+  <summary>Click to expand</summary>
+***
 
 ### Search Server
 
@@ -59,7 +64,7 @@ Screenshots from the Work in Progress visualisations here:
 
 * Building on the work we did here, we spent time exploring ways to visualize clusters of large number of image data using algorithms like t-sne and data vizualization libraries like d3.js
 
-
+</details>
 ---
 
 ---
