@@ -21,7 +21,7 @@ We explored possibility of html canvas and svg along with react to render these 
 
 Screenshots from the Work in Progress visualisations here: 
 
-
+![T-Sne Viz](https://github.com/tattle-made/docs/blob/master/assets/collage.png)
 
 
 
