@@ -1,3 +1,30 @@
+## June 28 to July 09 2021
+
+### WhatsApp Scraper/ Data 
+*Attempted:*
+* cross analysis of whatsapp data with external data containing fact checked information.
+* word frequency analysis of text in text and image items.
+* number of external links
+
+*Known Issues:*
+* Google translate issues- for example, common emoticons translated to the word 'bamboo'. Context also sometimes lost in translation.
+* The WhatsApp export chat with media does not export reliably. 
+
+*New Issues from Analysis:*
+* Change functionality of WhatsApp scraper to also check for variation in in-between rows in different exports of the same chat.
+
+### Building a performant interactive T-SNE visualization for web
+
+We needed to show ~2600 images on a webpage at once in a way that encouraged users to explore the underlying dataset. We used t-sne algorithm to layout these images as nodes in 2D space 
+
+We explored possibility of html canvas and svg along with react to render these nodes. We stuck to svg for now given the ease with which we could tap into html events to add interactions to it.
+
+Screenshots from the Work in Progress visualisations here: 
+
+
+
+
+
 ## June 11 to June 25 2021
 
 ### Website Tweaks
