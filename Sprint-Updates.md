@@ -4,8 +4,8 @@
 Made the search server's operation modes configurable via a .yml file instead of being hardcoded in the code. Mainly, this lets us selectively enable or disable loading of heavy ML models into memory depending on whether one intends to run the server with features dependent on those models or not.
 
 ### OGBV project with CIS
-*Pull out Tweets with slurs in hatebase, and attempt preliminary annotation
-https://github.com/tattle-made/OGBV
+* Pull out Tweets with slurs in hatebase, and attempt preliminary annotation.
+Link to Code: https://github.com/tattle-made/OGBV
 * Refine feature list for the tool.
 
 ### WhatsApp group analysis report
