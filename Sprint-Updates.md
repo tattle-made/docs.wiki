@@ -1,3 +1,18 @@
+## July 12 to July 23 2021
+
+### Improvements to Search Server 
+Made the search server's operation modes configurable via a .yml file instead of being hardcoded in the code. Mainly, this lets us selectively enable or disable loading of heavy ML models into memory depending on whether one intends to run the server with features dependent on those models or not.
+
+### OGBV project with CIS
+*Pull out Tweets with slurs in hatebase, and attempt preliminary annotation
+https://github.com/tattle-made/OGBV
+* Refine feature list for the tool.
+
+### WhatsApp group analysis report
+Amongst other small tasks, we worked on creating a Web UI for the upcoming report that emphasizes the interactive visualizations. 
+
+
+
 ## June 28 to July 09 2021
 
 ### WhatsApp Scraper/ Data 
@@ -28,6 +43,9 @@ Screenshots from the Work in Progress visualisations here:
 ---
 
 ## June 11 to June 25 2021
+<details>
+  <summary>Click to expand</summary>
+***
 
 ### Website Tweaks
 
@@ -41,6 +59,7 @@ Screenshots from the Work in Progress visualisations here:
 
 * Experimented with ML based and other image processing approaches to anonymise social media content for more ethical reporting on chat apps. 
 
+</details>
 
 ---
 
