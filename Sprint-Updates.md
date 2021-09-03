@@ -1,3 +1,18 @@
+
+## August 9 to August 20 2021
+
+### Website Changes 
+* Created a dedicated space on our website to host updates on our Research front 
+* We've also added links to our contributor's websites/portfolios on our community page 
+
+### Search Improvement
+* Work on the v 1.0 release of search engine is underway. Spent the week adding unit tests to the various media operators. Updated documentation for the project too. A dedicated webpage documenting the search server in detail to come soon. 
+
+
+## July 26 to August 6 2021
+This sprint was slow on tech development. We focused on publishing the report: (A Case Study of the Information Chaos During India's Second Covid-19 Wave)[https://tattle.co.in/articles/covid-whatsapp-public-groups/]
+
+
 ## July 12 to July 23 2021
 
 ### Improvements to Search Server 
