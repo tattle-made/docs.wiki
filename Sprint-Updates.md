@@ -8,12 +8,22 @@
 ### Search Improvement
 * Work on the v 1.0 release of search engine is underway. Spent the week adding unit tests to the various media operators. Updated documentation for the project too. A dedicated webpage documenting the search server in detail to come soon. 
 
+---
+
+---
 
 ## July 26 to August 6 2021
 This sprint was slow on tech development. We focused on publishing the report: (A Case Study of the Information Chaos During India's Second Covid-19 Wave)[https://tattle.co.in/articles/covid-whatsapp-public-groups/]
 
+---
+
+---
 
 ## July 12 to July 23 2021
+
+<details>
+  <summary>Click to expand</summary>
+***
 
 ### Improvements to Search Server 
 Made the search server's operation modes configurable via a .yml file instead of being hardcoded in the code. Mainly, this lets us selectively enable or disable loading of heavy ML models into memory depending on whether one intends to run the server with features dependent on those models or not.
@@ -26,10 +36,16 @@ Link to Code: https://github.com/tattle-made/OGBV
 ### WhatsApp group analysis report
 Amongst other small tasks, we worked on creating a Web UI for the upcoming report that emphasizes the interactive visualizations. 
 
+</details>
 
+---
+
+---
 
 ## June 28 to July 09 2021
-
+<details>
+  <summary>Click to expand</summary>
+***
 ### WhatsApp Scraper/ Data 
 *Attempted:*
 * cross analysis of whatsapp data with external data containing fact checked information.
@@ -52,6 +68,7 @@ We explored possibility of html canvas and svg along with react to render these 
 Screenshots from the Work in Progress visualisations here: 
 
 ![T-Sne Viz](https://github.com/tattle-made/docs/blob/master/assets/collage.png)
+</details>
 
 ---
 
