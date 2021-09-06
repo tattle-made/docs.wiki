@@ -1,3 +1,20 @@
+## August 23 to Sep 4 2021:
+
+### Fact check DB/Dashboard =
+* Made the number of articles in each week visible on the dashboard
+* Fixed a typo in the dashboard
+* Renamed tattle-research repository on GitHub to factchecking-sites-scraper. This was long due. Updated the documentation for the repository. 
+
+### Search Improvement
+Continued work on the v 1.0 release of search engine. Incorporated Gatsby to generate documentation for the project using the markdown files. 
+
+### Other Tasks:
+* Converged on a GitHub issues conventions. Either closed or categorized old issues. 
+* Preliminary work to collect OGBV content from Instagram at scale. 
+
+---
+
+---
 
 ## August 9 to August 20 2021
 
