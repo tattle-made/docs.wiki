@@ -1,6 +1,6 @@
 ## August 23 to Sep 4 2021:
 
-### Fact check DB/Dashboard =
+### Fact check DB/Dashboard:
 * Made the number of articles in each week visible on the dashboard
 * Fixed a typo in the dashboard
 * Renamed tattle-research repository on GitHub to factchecking-sites-scraper. This was long due. Updated the documentation for the repository. 
