@@ -1,3 +1,10 @@
+## Sep 6 to Sep 17
+
+### Search Updates
+Continued work on the v 1.0 release of search engine. Refactored modules into core, features and operators. Began adding tests for the core modules. Documentation website describing the architecture and how to contribute to the search engine will be released later this month.
+
+
+
 ## August 23 to Sep 4 2021:
 
 ### Fact check DB/Dashboard:
@@ -30,8 +37,13 @@ Continued work on the v 1.0 release of search engine. Incorporated Gatsby to gen
 ---
 
 ## July 26 to August 6 2021
+<details>
+  <summary>Click to expand</summary>
+***
+
 This sprint was slow on tech development. We focused on publishing the report: (A Case Study of the Information Chaos During India's Second Covid-19 Wave)[https://tattle.co.in/articles/covid-whatsapp-public-groups/]
 
+</details>
 ---
 
 ---
