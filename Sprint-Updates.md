@@ -3,7 +3,9 @@
 ### Search Updates
 Continued work on the v 1.0 release of search engine. Refactored modules into core, features and operators. Began adding tests for the core modules. Documentation website describing the architecture and how to contribute to the search engine will be released later this month.
 
+---
 
+---
 
 ## August 23 to Sep 4 2021:
 
