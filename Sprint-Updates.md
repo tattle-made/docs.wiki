@@ -1,4 +1,4 @@
-## October 11 2021 to October 22 2021
+## October 11 to October 22 2021
 
 ### OGBV
 Added Twitter and Instagram Scrapers - it scrapes the posts, uploads the images/videos to s3 bucket and finally stores the post metadata to mongo-db - Scrapers
