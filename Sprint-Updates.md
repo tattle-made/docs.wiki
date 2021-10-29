@@ -1,4 +1,20 @@
-## Sep 6 to Sep 17
+## October 11 2021 to October 22 2021
+
+### OGBV
+Added Twitter and Instagram Scrapers - it scrapes the posts, uploads the images/videos to s3 bucket and finally stores the post metadata to mongo-db - Scrapers
+
+### Search Updates
+Added some end to end tests for the index and search end to end workflow. Changes haven't been merged to master yet but can be perused here - feat : add test for /represent image · tattle-made/tattle-api@1e3d8d1
+
+### Deployed Metabase to Kubernetes
+The official method for installing metabase on kubernetes does not seem to be supported anymore. We did a barebones install of metabase backed by our SQL database. The config files for this are available here - Metabase on Kubernetes
+
+
+---
+
+---
+
+## Sep 6 to Sep 17 2021:
 
 ### Search Updates
 Continued work on the v 1.0 release of search engine. Refactored modules into core, features and operators. Began adding tests for the core modules. Documentation website describing the architecture and how to contribute to the search engine will be released later this month.
@@ -8,7 +24,8 @@ Continued work on the v 1.0 release of search engine. Refactored modules into co
 ---
 
 ## August 23 to Sep 4 2021:
-
+<details>
+  <summary>Click to expand</summary>
 ### Fact check DB/Dashboard:
 * Made the number of articles in each week visible on the dashboard
 * Fixed a typo in the dashboard
@@ -20,20 +37,22 @@ Continued work on the v 1.0 release of search engine. Incorporated Gatsby to gen
 ### Other Tasks:
 * Converged on a GitHub issues conventions. Either closed or categorized old issues. 
 * Preliminary work to collect OGBV content from Instagram at scale. 
-
+</details>
 ---
 
 ---
 
 ## August 9 to August 20 2021
-
+<details>
+  <summary>Click to expand</summary>
+***
 ### Website Changes 
 * Created a dedicated space on our website to host updates on our Research front 
 * We've also added links to our contributor's websites/portfolios on our community page 
 
 ### Search Improvement
 * Work on the v 1.0 release of search engine is underway. Spent the week adding unit tests to the various media operators. Updated documentation for the project too. A dedicated webpage documenting the search server in detail to come soon. 
-
+</details>
 ---
 
 ---
