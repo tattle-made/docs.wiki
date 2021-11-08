@@ -1,14 +1,14 @@
-## October 25 2021 to November 5 2021
+## October 25 to November 5 2021
 
 ### OGBV project
-*Pushed website for OGBV project: Tattle - Tattle
-*Made a proof of concept development for a custom multiuser multilingual annotation UI for annotating tweets to train ML model for OGBV detection. 
-*Added Documentation for Twitter and Instagram Scrapers 
-*Updated the twitter scraper to scrape the tweets iterating along the dates in the given range
+* Pushed website for OGBV project: https://tattle.co.in/products/ogbv
+* Made a proof of concept development for a custom multiuser multilingual annotation UI for annotating tweets to train ML model for OGBV detection. 
+* Added Documentation for Twitter and Instagram Scrapers:https://github.com/tattle-made/OGBV
+* Updated the twitter scraper to scrape the tweets iterating along the dates in the given range
 
 ### Search Updates
 Our documentation for the search server existed as markdown files on Github. We used Gatsby to convert it into a dedicated documentation site.
-![](https://github.com/tattle-made/docs/blob/master/assets/feluda-screenshot.png)
+![feluda_doc](https://github.com/tattle-made/docs/blob/master/assets/feluda-screenshot.png)
 
 ---
 
