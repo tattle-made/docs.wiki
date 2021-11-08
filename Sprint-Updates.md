@@ -1,3 +1,19 @@
+## October 25 2021 to November 5 2021
+
+### OGBV project
+*Pushed website for OGBV project: Tattle - Tattle
+*Made a proof of concept development for a custom multiuser multilingual annotation UI for annotating tweets to train ML model for OGBV detection. 
+*Added Documentation for Twitter and Instagram Scrapers 
+*Updated the twitter scraper to scrape the tweets iterating along the dates in the given range
+
+### Search Updates
+Our documentation for the search server existed as markdown files on Github. We used Gatsby to convert it into a dedicated documentation site.
+![](https://github.com/tattle-made/docs/blob/master/assets/feluda-screenshot.png)
+
+---
+
+---
+
 ## October 11 to October 22 2021
 
 ### OGBV
@@ -15,10 +31,11 @@ The official method for installing metabase on kubernetes does not seem to be su
 ---
 
 ## Sep 6 to Sep 17 2021:
-
+<details>
+  <summary>Click to expand</summary>
 ### Search Updates
 Continued work on the v 1.0 release of search engine. Refactored modules into core, features and operators. Began adding tests for the core modules. Documentation website describing the architecture and how to contribute to the search engine will be released later this month.
-
+</details>
 ---
 
 ---
