@@ -12,8 +12,9 @@
 * We developed a tool to annotate images for the OGBV project ([Tattle - Tattle](https://tattle.co.in/products/ogbv/))
 * We vetted a few available tools (discussion here: (https://github.com/tattle-made/OGBV/discussions/2)), but went ahead with our bespoke tool mainly because of our need to have multiple users login and work on the project and support multiple languages within the software.
 
-![](https://github.com/tattle-made/docs/blob/master/assets/Screenshot%202021-11-22%20at%2010.39.29%20AM.png)
-![](https://github.com/tattle-made/docs/blob/master/assets/screencapture-ogbv-annotator-tattle-co-in-posts-2021-11-22-10_41_28.png)
+<img src="https://github.com/tattle-made/docs/blob/master/assets/screencapture-ogbv-annotator-tattle-co-in-posts-2021-11-22-10_41_28.png" alt="ann_UI2" width="500">
+
+<img src="https://github.com/tattle-made/docs/blob/master/assets/Screenshot%202021-11-22%20at%2010.39.29%20AM.png" alt="ann_UI1" width="500">
 
 * This would be our second iteration of a bespoke annotation tool. If anyone's working with or needs multi user annotation tools especially equipped for multimodal and multilingual data, please ping us. We should be able to help.
 * Added krippendorrf scores notebook implemented using simpledorf library on a sample annotators data.
@@ -32,7 +33,7 @@
 
 ### Search Updates
 Our documentation for the search server existed as markdown files on Github. We used Gatsby to convert it into a dedicated documentation site.
-![feluda_doc](https://github.com/tattle-made/docs/blob/master/assets/feluda-screenshot.png)
+<img src="https://github.com/tattle-made/docs/blob/master/assets/feluda-screenshot.png" alt="feluda_doc" width="500">
 
 
 ---
