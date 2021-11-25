@@ -1,3 +1,27 @@
+## November 8 to November 19 2021
+
+### Memebox
+
+* We participated in FossHack 2021 with a project called memebox. ( [FOSS United (@FOSSUnited) | Twitter](https://twitter.com/FOSSUnited), [FOSS Hack 2021 (@FOSSHack) | Twitter](https://twitter.com/FOSSHack))
+* We tried to rebuild a version of our social media archiving software suited for bookmarking and cataloguing memes. 
+* [Github repo](https://github.com/tattle-made/memebox)
+* demo video on [Vimeo](https://vimeo.com/645765582)
+
+### OGBV  Annotation
+
+* We developed a tool to annotate images for the OGBV project ([Tattle - Tattle](https://tattle.co.in/products/ogbv/))
+* We vetted a few available tools (discussion here: (https://github.com/tattle-made/OGBV/discussions/2)), but went ahead with our bespoke tool mainly because of our need to have multiple users login and work on the project and support multiple languages within the software.
+
+![](https://github.com/tattle-made/docs/blob/master/assets/Screenshot%202021-11-22%20at%2010.39.29%20AM.png)
+![](https://github.com/tattle-made/docs/blob/master/assets/screencapture-ogbv-annotator-tattle-co-in-posts-2021-11-22-10_41_28.png)
+
+* This would be our second iteration of a bespoke annotation tool. If anyone's working with or needs multi user annotation tools especially equipped for multimodal and multilingual data, please ping us. We should be able to help.
+* Added krippendorrf scores notebook implemented using simpledorf library on a sample annotators data.
+
+### OGBV Scraper
+
+* Updated the twitter scraper to upload additional fields such as *whether post is reply or not, whether post is a retweet or not, language of the tweet, timestamp of scraping*
+
 ## October 25 to November 5 2021
 
 ### OGBV project
@@ -10,12 +34,15 @@
 Our documentation for the search server existed as markdown files on Github. We used Gatsby to convert it into a dedicated documentation site.
 ![feluda_doc](https://github.com/tattle-made/docs/blob/master/assets/feluda-screenshot.png)
 
+
 ---
 
 ---
 
 ## October 11 to October 22 2021
 
+<details>
+  <summary>Click to expand</summary>
 ### OGBV
 Added Twitter and Instagram Scrapers - it scrapes the posts, uploads the images/videos to s3 bucket and finally stores the post metadata to mongo-db: https://github.com/tattle-made/OGBV/tree/main/Scrapers
 
@@ -25,7 +52,7 @@ Added some end to end tests for the index and search end to end workflow. Change
 ### Deployed Metabase to Kubernetes
 The official method for installing metabase on kubernetes does not seem to be supported anymore. We did a barebones install of metabase backed by our SQL database. The config files for this are available here: https://gist.github.com/dennyabrain/bfb01368f15fec57dd5c195ba6ecdbbb
 
-
+</details>
 ---
 
 ---
