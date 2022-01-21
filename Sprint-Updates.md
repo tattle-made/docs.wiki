@@ -28,7 +28,7 @@ Fixed a bug on the annotation UI ([link](https://github.com/tattle-made/OGBV/com
 
 
 ## Fact checking database work
-- [Swastika](https://github.com/Swastikamohapatra) wrote scraper for two fact checking sites that are currently under testing.&#x20;
+- [Swastika](https://github.com/Swastikamohapatra) wrote scrapers for two fact checking sites that are currently under testing: https://github.com/tattle-made/factchecking-sites-scraper/tree/the-logical-indian
 
 ---
 
