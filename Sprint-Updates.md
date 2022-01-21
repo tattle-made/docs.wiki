@@ -30,8 +30,11 @@ Fixed a bug on the annotation UI ([link](https://github.com/tattle-made/OGBV/com
 ## Fact checking database work
 - [Swastika](https://github.com/Swastikamohapatra) wrote scraper for two fact checking sites that are currently under testing.&#x20;
 
+---
 
+---
 ## November 21 2021 to December 17 2021
+
 - Updated the twitter scraper to scrap all the data fields(except *cashtags*) fetched by twint.
 - Added experiment notebooks for slur replacement methodology using *fuzzywuzzy* library,which uses *Levenstein distance* under the hood.
 - Added script for text extraction using different tools such as *py-tesseract* and *easy-ocr* and compared the results.
@@ -53,9 +56,14 @@ The Sprint is being tracked on Github Projects. Find the open tasks here - [Buil
 
 The first user story regarding token management has already been merged into the [main branch](https://github.com/tattle-made/kosh-v2/commit/31fd860c6289d36b77060deaffee7d32b23530f8] by [Guru Prasad](https://github.com/gpstrange)
 
+---
+
+---
 
 
 ## November 8 to November 19 2021
+<details>
+  <summary>Click to expand</summary>
 
 ### Memebox
 
@@ -80,7 +88,15 @@ The first user story regarding token management has already been merged into the
 
 * Updated the twitter scraper to upload additional fields such as *whether post is reply or not, whether post is a retweet or not, language of the tweet, timestamp of scraping*
 
+</details>
+---
+
+---
+
 ## October 25 to November 5 2021
+
+<details>
+  <summary>Click to expand</summary>
 
 ### OGBV project
 * Pushed website for OGBV project: https://tattle.co.in/products/ogbv
@@ -92,7 +108,7 @@ The first user story regarding token management has already been merged into the
 Our documentation for the search server existed as markdown files on Github. We used Gatsby to convert it into a dedicated documentation site.
 <img src="https://github.com/tattle-made/docs/blob/master/assets/feluda-screenshot.png" alt="feluda_doc" width="500">
 
-
+</details>
 ---
 
 ---
