@@ -1,4 +1,4 @@
-# December 21 2021 to Jan 17 2021
+# Dec 21 2021 to Jan 17 2022
 
 ## Twitter Scraper
 - Updated the scraper with logging, inputs from file, until-since functionality, multi threading for scrapping simultaneously: https://github.com/tattle-made/OGBV/blob/main/Scrapers/Twitter/dev_twitterscraper_replies_until_since.py 
