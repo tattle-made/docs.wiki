@@ -2,7 +2,7 @@
 
 ## Twitter Scraper
 - Updated the scraper with logging, inputs from file, until-since functionality, multi threading for scrapping simultaneously: https://github.com/tattle-made/OGBV/blob/main/Scrapers/Twitter/dev_twitterscraper_replies_until_since.py 
-- Added script for data uploading to mongo and s3: (https://github.com/tattle-made/OGBV/blob/main/Scrapers/Twitter/dev_twitter_datauploader.py")
+- Added script for data uploading to mongo and s3: https://github.com/tattle-made/OGBV/blob/main/Scrapers/Twitter/dev_twitter_datauploader.py
 
 ## Annotator Allocation
 - Added script for allocating posts to annotators based on the criteria defined: https://github.com/tattle-made/OGBV/blob/main/allotment.py
@@ -13,7 +13,7 @@
 ## Kosh
 We've been refactoring and rebuilding parts of our archive. This is nearing completion and we'll be opening up the service to a closed beta soon. In the meanwhile here are some links to follow along on the development. We'll be updating individual project READMEs soon.
 
-* Work in proress Documentation for Feluda, our Search Service - [Tattle Search Documentation](http://feluda.tattle.co.in.s3-website.ap-south-1.amazonaws.com)
+* Work in progress Documentation for Feluda, our Search Service - [Tattle Search Documentation](http://feluda.tattle.co.in.s3-website.ap-south-1.amazonaws.com)
 * Feluda Codebase - [GitHub - tattle-made/tattle-api: A configurable multimedia...](https://github.com/tattle-made/tattle-api)
 
 * The archive software - [GitHub - tattle-made/kosh-v2](https://github.com/tattle-made/kosh-v2/)
@@ -24,11 +24,11 @@ We've been refactoring and rebuilding parts of our archive. This is nearing comp
 We've been exploring ways to use our work on the [OGBV project](https://tattle.co.in/products/ogbv/ "Tattle - Tattle") via a chrome extension to mediate user experience on twitter. We did some early prototyping on using a chrome extension to  replace slurs seen on twitter UI and to add inline UI elements to provide affordances to users to act on individual tweets.
 
 ## Annotation UI;
-Fixed a bug on the annotation UI ([link](https://github.com/tattle-made/OGBV/commit/94c34660c0ea58ef31ba0d35093e066559dfce47 "fix : users now get alloted posts in the same order · tattle-made/OGBV@94c3466")) to ensure that all users are allocated posts in the same order. This enables easy comparison of posts across users while trying to discuss annotations post facto.
+Fixed a bug on the annotation UI ([link](https://github.com/tattle-made/OGBV/commit/94c34660c0ea58ef31ba0d35093e066559dfce47 "fix : users now get allotted posts in the same order · tattle-made/OGBV@94c3466")) to ensure that all users are allocated posts in the same order. This enables easy comparison of posts across users while trying to discuss annotations post facto.
 
 
 ## Fact checking database work
-- Swastika wrote scraper for two fact checking sites that are currently under testing.&#x20;
+- [Swastika](https://github.com/Swastikamohapatra) wrote scraper for two fact checking sites that are currently under testing.&#x20;
 
 
 ## November 21 2021 to December 17 2021
@@ -41,7 +41,7 @@ Fixed a bug on the annotation UI ([link](https://github.com/tattle-made/OGBV/com
 1. The app now remembers what post you were when you last used the app. So when you relogin or reopen the window, your session will resume for your last post.
 2. Change of logic of what is completed a “complete” annotation. Now only if a user fills all of the first 3 fields in the annotation form, then it is considered complete.
 3. Added a none of the above option to the 4th question
-4. At the very top of the window, next to the app namee you can see how many of your posts are pending completion.
+4. At the very top of the window, next to the app name you can see how many of your posts are pending completion.
 5. I’ve made it so that if the image is larger than the window height of the post area, it will become scrollable
 6. Seeded the database with English and Tamil posts and allocated it to corresponding annotators.
 
@@ -51,7 +51,7 @@ We have on-boarded  new developers and volunteers to work on Kosh. To facilitate
 
 The Sprint is being tracked on Github Projects. Find the open tasks here - [Build software better, together](https://github.com/orgs/tattle-made/projects/9/views/5)
 
-The first user story regarding token management has already been merged into the [main branch](https://github.com/tattle-made/kosh-v2/commit/31fd860c6289d36b77060deaffee7d32b23530f8] ["link"](tattle-made/kosh-v2@31fd860") by Guru Prasad (github id : gpstrange, twitter id : gpstrange )
+The first user story regarding token management has already been merged into the [main branch](https://github.com/tattle-made/kosh-v2/commit/31fd860c6289d36b77060deaffee7d32b23530f8] by [Guru Prasad](https://github.com/gpstrange)
 
 
 
