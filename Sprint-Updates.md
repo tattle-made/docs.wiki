@@ -1,3 +1,25 @@
+# Feb 22 2022 to March 4 2022
+
+## Allocation Automation
+- Added script for automating allocation and uploading to spreadsheet as a backup to annotation UI 
+- Allocation is done using following criteria - the k% posts for 3 random annotators and remaining (100-k)% posts for any one annotator.
+- google-spreadsheet api is used to automate writing to spreadsheets.
+- Link - OGBV/allocation_spreadsheet_automate.py at main · tattle-made/OGBV
+
+## Annotations
+- Finished pairwise annotations
+
+## FastAPI Integration to HF Model
+- Integrated FastAPI to one of the english models (Maha/OGBV-gender-twtrobertabase-en-trac1 · Hugging Face) on local machine to validate the results 
+
+## Pooling Task
+- Trained binary classifiers for  English,Hindi and Tamil to predict the hatefulness of tweets-pushed the models to HF hub.(OGBV/pooling at main · tattle-made/OGBV)
+- Predicted the hatefulness of unlabelled tweets using the trained ML models.
+- Performed stratified pooling to pick 8000 tweets per language for annotation## Pooling Task
+
+## Stress Tested the Annotation UI:
+- Added prompts to alert annotators about changes in annotation. 
+
 # Dec 21 2021 to Jan 17 2022
 
 ## Twitter Scraper
