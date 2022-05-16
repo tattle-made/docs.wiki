@@ -1,3 +1,43 @@
+
+# March 31, 2022 to April 9, 2022 (in person sprint)
+
+## Fact Checking Database:
+- pushed three new fact checking sites to production. Scraped historical data
+- Wrote tracker script to check status of fresh hits to fact checking sites data
+ 
+## Kosh
+- Tested the script to add data from factcheck database to kosh
+
+## OGBV Project
+
+- Implemented the archive tweet and invoke network features at the tweet level at opposed to the URL level 
+- It is now possible to unblur slurs momentarily
+- Add support for ML model based categorizing tweets via an API call
+- Attempted to run approximate slur detection in the browser via pydiode but could not finish it in the time needed.
+- Setup Mace to measure annotator reliability
+
+
+# March 7, 2022 to March 18 2022
+
+## Grant for Web Project
+- Created preliminary mock ups for the Monetization Psychological study.
+
+![monk_monetary-metrics](https://user-images.githubusercontent.com/13188366/168521325-cf856628-e107-4b96-b9ef-b95cec27f764.png)
+![monk_vanity-metrics](https://user-images.githubusercontent.com/13188366/168521333-c23d4501-eca1-47ba-be31-cd0db0395e5d.png)
+
+
+## Centralized Project Management 
+- Since we use Github Projects to plan out sprints and milestones and track progress, anyone interested in helping us with our immediate roadmap can use this project page to find issues and features that interest them - [link](https://github.com/orgs/tattle-made/projects?type=beta)
+
+## Improvements in Documentation for the OGBV Plugin
+- [browser extension README] (https://github.com/tattle-made/OGBV/tree/main/browser%20extension) 
+- [backend README](https://github.com/tattle-made/OGBV/tree/main/browser%20extension/api-server)
+- [frontend README] (https://github.com/tattle-made/OGBV/tree/main/browser%20extension/plugin)
+
+## FastAPI Integration to HF Model
+- Added test script for testing user queries: https://github.com/tattle-made/OGBV/tree/main/FastAPI%20-%20OGBV
+
+
 # Feb 22 2022 to March 4 2022
 
 ## Allocation Automation
