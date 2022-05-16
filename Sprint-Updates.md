@@ -1,3 +1,24 @@
+# 11th April - April 22, 2022
+
+## OGBV Project
+- Improved the core DOM parsing part of the code. With some assumptions, it should be able to quickly respond to changing DOM structure by modifying a line of code [here](https://github.com/tattle-made/OGBV/blob/main/browser%20extension/plugin/src/twitter/parser.js)
+- Added support for plugin features on search result page
+- Relying more on event listeners as opposed to time based solutions for running the tweet processors. Could be improved further to run reliably.
+- Wrote script for model benchmarking.
+- Setup model training pipeline to evaluate various model architectures and tested the pipeline.
+
+## Viral Spiral
+- Wrote a script to take data from a Google Sheet and convert it into PDF of cards for [playtest.](https://github.com/tattle-made/Viral-Spiral/tree/b0cf6738139dffc9961a57dc0c4951a7561bed88/playtest-card-generator)
+
+## Kosh
+- Added factcheck database to kosh and indexed around 3000 posts.
+- Identified some pattern of failures in indexing which need to be debugged before proceeding further.
+
+## Fact-checking scraper
+- Added appropriate error handling and logging files.
+
+## Annotator
+- Created Wireframes for features related to administering and managing annotation projects using the Annotator.
 
 # March 31, 2022 to April 9, 2022 (in person sprint)
 
