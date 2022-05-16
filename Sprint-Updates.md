@@ -1,3 +1,49 @@
+# 25th April to 13th May, 2022&#x20;
+
+## GftW Project Platform Development
+
+- Add Authentication :  [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#12](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/12 "Add JWT based authentication")
+- Create Seeder Scripts for User and Allocations [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#13](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/13 "Write seeder script to create a certain number of users and allocate posts to their feed")
+- Write Seeder script to get posts from Google Sheet into the database [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#14](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/14 "Write seeder script to add posts from a google sheet to database")
+- Measure User Events : [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#25](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/25 "Measure User events")
+- Add SQL Data Models : [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#16](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/16 "Add SQL Datamodels")
+- Add Feeds : [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#26](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/26 "Create route to get feed")
+- Measure Secondary Events : [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#29](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/29 "Measure Secondary Events")
+- Add triggers to advance users through study phases : [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#15](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/15 "Add triggers to advance user from one phase to another")
+- Render Different screens based on User's Progress in the study : [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#31](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/31 "Render Different Screens based on User's Progress in the Study Phase")
+- Show User metrics based on their study groups : [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#32](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/32 "Measure and Display User Metrics based on Study Group")
+- Include real content on the UI :  [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#40](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/40 "Include real Content on the UI")
+- Add Post Study Survey : [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#42](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/42 "Add Post Study Survey")
+- Build Fail Safe for Bad Network :  [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#41](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/41 "Build fail safe for bad network")
+- Enabled and facilitated payment system to study participants using Razorpay
+
+# OGBV Project
+
+- Coordinate with the Visual Designers
+  - Finished Visual Design of Landing Page and User Guide
+  - Design Asset Handoff done
+  - Created gifs to illustrate various features
+![landing-page-design](https://user-images.githubusercontent.com/13188366/168522803-b8e4d68a-5d25-4fb3-9842-cccac949b2cb.png)
+
+
+
+- Built Proof of concept for using the hand-drawn patterns as border around divs in a way that is responsive to different screen widths
+
+![border-2](https://user-images.githubusercontent.com/13188366/168522825-0bac5e7c-08ce-4803-a00d-cab3903c4117.png)
+![border-one](https://user-images.githubusercontent.com/13188366/168522827-27af66b7-0878-4ba7-ae9d-d1ef1e8c3d9f.png)
+
+
+
+### Machine Learning :
+
+- [ ] Completed training models on all existing datasets for 3 languages
+- [ ] Evaluated the performance of trained models on the test dataset for all 3 labels&#x20;
+- [ ] Wrote script for domain adaptation
+
+
+
+
+
 # 11th April - April 22, 2022
 
 ## OGBV Project
