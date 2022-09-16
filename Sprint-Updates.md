@@ -1,4 +1,228 @@
+# 5 September to 16 September 2022
+
+### Uli
+
+- Reduced the size of ogbv-ml-rest docker by 60% and the time to reload the container again by a similar amount by using docker/k8 volumes&#x20.
+  - [feat: Remove "download model" logic out of Dockerfile....](https://github.com/tattle-made/OGBV/commit/7513013b83b0409696e2db2bd717d066c4bf15d5 "feat: Remove \"download model\" logic out of Dockerfile. Closes #119 · tattle-made/OGBV@7513013")
+- Create k8 files for GKE autopilot.
+  - [OGBV/ogbv-ml-rest/k8](https://github.com/tattle-made/OGBV/tree/42ab697a19da194d97ec9c4de191627923b14895/ogbv-ml-rest/k8 "OGBV/ogbv-ml-rest/k8 at 42ab697a19da194d97ec9c4de191627923b14895 · tattle-made/OGBV")
+- Gathered questions for ML feedback feature and added a prototype of it.
+- Created a local visualization of ULI data, to be deployed as a dashboard.
+
+### GftW
+- Handed off final analysis data to team MP. On standby for data fidelity issues.
+
+<br>
+
+
+
+---
+
+---
+
+# 22nd August to 2nd September 2022
+
+
+
+## GftW
+
+- Handed off study analysis data to Team MP
+
+## Uli
+
+- Added a blogpost that functions as an entry point to get started with AWS co-pilot
+- Added a potential way to host Uli on co-pilot
+- Made significant progress on removing download model logic from the docker image, storing persistent data using volumes and making running the model much faster upon subsequent runs
+
+## Viral Spiral
+
+- Implemented e2e test to test test \`viral-spiral-backend\`
+- Added a scaffold for the game room
+
+## Organizational Stuff
+
+Made progress on Quarter Planning and putting it into a Vision, Goal, Bets Initiative Framework
+
+- Set up organizational calendar
+- Starting off with Tattle Comms
+- Open Call on PoSH
+
+<br>
+
+
+
+---
+
+---
+# 7th August 2022 to 19th August 2022
+
+<details>
+  <summary>Click to expand</summary>
+
+
+## GftW
+
+- Submitted the interim report \[link]\([Interim Report for Using Web Monetization for Incentivizing...](https://community.interledger.org/tct/interim-report-for-using-web-monetization-for-incentivizing-sharing-of-good-content-hfl "Interim Report for Using Web Monetization for Incentivizing Sharing of ‘Good’ Content"))
+- Sent out payments to all participants
+
+## Viral Spiral:
+
+- Dockerized viral-spiral-backend&#x20;
+  - [GitHub - tattle-made/viral-spiral-backend at feat/docker](https://github.com/tattle-made/viral-spiral-backend/tree/feat/docker "GitHub - tattle-made/viral-spiral-backend at feat/docker")
+- Moved socket messages into models to document API between frontend and backend
+  - [Added first set of message templates · tattle-made/viral-spiral-backend@aba9bb1](https://github.com/tattle-made/viral-spiral-backend/commit/aba9bb1595cc15898ec778796bc7b1a04e57d549 "Added first set of message templates · tattle-made/viral-spiral-backend@aba9bb1")
+
+## Website
+
+- Started working on adding support for blog posts to the website. Now any .md file added to the /blog folder shows up as a blog post on the website.
+- [WIP commit]\([feat: add source and trasnform plugins for people, blog and...](https://github.com/tattle-made/website/commit/5280aab81432544def4f94c49749fab0937e3163 "feat: add source and trasnform plugins for people, blog and project · tattle-made/website@5280aab"))
+
+## Infrastructure
+
+- Explored Google Kubernetes Engine Autopilot and Cloud run as cost effective alternatves to our current k8 cluster on AWS.&#x20;
+  - Happy with the scale down to&#x20;
+- Explored AWS Autopilot as a cheaper alternative to host Uli
+
+</details>
+---
+
+---
+
+# 13th June 2022 to 24th June 2022
+
+<details>
+  <summary>Click to expand</summary>
+
+## GitHub:
+
+- Focus group discussion with GitHub
+
+## Uli
+
+- Translate Usability Study feedback into actionable items and created Project Management Page for it - [Build software better, together](https://github.com/orgs/tattle-made/projects/20/views/2 "Build software better, together")
+- Train a single model on for all languages for each label on concatenated dataset
+- Data  analysis on existing datasets
+
+## GfW
+
+- Send onboarding emails to ~ 900 people
+- Figure out payments for study participants
+- Build automations via Github Actions to update dashboard, user status, email bookkeeping
+  - [https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/tree/main/actions/post-status-breakdown](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/tree/main/actions/post-status-breakdown "Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/actions/post-status-breakdown at main · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour")
+  - [Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/actions/post-status-breakdown at main](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/tree/main/actions/post-status-breakdown)
+
+## Viral Spiral
+
+- Begun Requirement Gathering for the digital prototype
+- Research into finding suitable UI engine for the project
+
+</details>
+---
+
+---
+
+# 30th May 2022 to 10th June 2022
+
+<details>
+  <summary>Click to expand</summary>
+
+## GfW
+
+- Onboarded first 20 users to the study
+- Audit user data, post metrics and user metrics
+
+## OGBV/Uli
+
+- Plan Usability Study and Create artefacts for the Note Takers
+- Finish a feature complete User Guide
+- Document model results and error analysis
+- Make notes on related research papers
+
+## Viral Spiral
+
+- Conduct Playtesting and refine game mechanics
+
+## Kosh
+
+- Document Plans to improve Kosh Resiliency - [Plan for Improving Kosh's Resiliency · Discussion #66 · tattle-made/kosh-v2](https://github.com/tattle-made/kosh-v2/discussions/66 "Plan for Improving Kosh's Resiliency · Discussion #66 · tattle-made/kosh-v2")
+
+<br>
+
+</details>
+---
+
+---
+
+# 16th May to 27th May, 2022&#x20;
+<details>
+  <summary>Click to expand</summary>
+
+## GfW
+
+- Add support for environments on Frontend\
+[feat : add environments and show on login screen ·...](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/commit/b6f5a15c4bf10908a7492aed0ff844657bfc4383 "feat : add environments and show on login screen · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour@b6f5a15")\
+[feat : add environments support for frontend ·...](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/commit/28af0b418316fe471ed0ee8de9963ca18dd3f5c9 "feat : add environments support for frontend · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour@28af0b4")
+
+- Seed Database with Indian Usernames as opposed to Random usernames
+
+[feat : add indian usernames ·...](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/commit/ad4797a77e9540d3cf29144ffe849cb92d609ad2 "feat : add indian usernames · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour@ad4797a")\
+[feat : seeder script for indian usernames ·...](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/commit/20602baec2613cdb140acf250fd4bda5c91bc6a2 "feat : seeder script for indian usernames · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour@20602ba")
+
+- Add survey form post study
+
+[feat : add post study survey form ·...](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/commit/ef090fb11c34c900e97968e7916a72518cfb1704 "feat : add post study survey form · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour@ef090fb")
+
+- Fix incorrect displaying of User Metrics
+
+[feat : move some code out of transaction ·...](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/commit/fbb5a69b25de7310b581dbaa67b196493039979b "feat : move some code out of transaction · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour@fbb5a69")\
+[fix : solve incorrect computation of User Metrics ·...](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/commit/f1db90c7c91c5e23d05783885dbd0d24e5eb49e7 "fix : solve incorrect computation of User Metrics · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour@f1db90c")
+
+- Simplify and refactor post metric collection
+
+[uniformize recording of post metrics ·...](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/commit/50bd7a1d3a7c3119f6f7aff3d52cffc149a4af48 "uniformize recording of post metrics · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour@50bd7a1")\
+[feat : refactor component pages into one factory component...](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/commit/b54a6b72219b66a2b330062b21600d25917ee8d8 "feat : refactor component pages into one factory component · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour@b54a6b7")\
+[chore : cleanup feed and post metrics ·...](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/commit/4b976e23d8a032cc6bd52a4a6c52d4880d46de1c "chore : cleanup feed and post metrics · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour@4b976e2")
+
+- Add Content Pages to the app
+
+Add Consent Form : [feat: add consent form ·...](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/commit/be4140816788d64361402bc40cdd8941afd4fc8b "feat: add consent form · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour@be41408")\
+Add Signup Information : [feat : add sign up information on login page ·...](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/commit/634875123e7f6ae1493fdc6a9ffe9727ee55905e "feat : add sign up information on login page · tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour@6348751")
+
+- Add project intro for README
+
+## OGBV
+
+- Website
+
+Setup Repository Structure \
+[feat : init setup · tattle-made/OGBV@b15332f](https://github.com/tattle-made/OGBV/commit/b15332ff0a9a1ac5368684974da475e5fe0e4c8b "feat : init setup · tattle-made/OGBV@b15332f")\
+Translated Landing page design to Code \
+[feat : add landing section and misc styling things · tattle-made/OGBV@2c1c586](https://github.com/tattle-made/OGBV/commit/2c1c5861cb86b487c2c058c06ecb6bc4c7a6cb92 "feat : add landing section and misc styling things · tattle-made/OGBV@2c1c586")\
+[feat : misc changes · tattle-made/OGBV@6dbdcc2](https://github.com/tattle-made/OGBV/commit/6dbdcc2ff6afa8b02181f71a331adacd1186dfaa "feat : misc changes · tattle-made/OGBV@6dbdcc2")\
+Add CI/CD workflow : \
+[feat : add CI/CD for uli website · tattle-made/OGBV@e679e5c](https://github.com/tattle-made/OGBV/commit/e679e5ca19bdf049981863550c321e0c14560363 "feat : add CI/CD for uli website · tattle-made/OGBV@e679e5c")\
+Create Content Pages for Landing Page and Privacy Policy\
+[feat : add privacy policy · tattle-made/OGBV@cd22741](https://github.com/tattle-made/OGBV/commit/cd227416de2773cdfc52fbee9c913e8ea4756a8c "feat : add privacy policy · tattle-made/OGBV@cd22741")\
+[feat : add about page and style nav links · tattle-made/OGBV@e158dfa](https://github.com/tattle-made/OGBV/commit/e158dfa98c5d8857a5fc47ab4e976ea6053c975a "feat : add about page and style nav links · tattle-made/OGBV@e158dfa")
+
+- Plugin\
+- Apply new visual styling\
+- Prepare Chrome Store Page and submit for review
+
+- Machine Learning\
+Compared the performance of different models and datasets.\
+Trained and evaluated models on our dataset\
+Started domain adaptation experiments
+
+</details>
+---
+
+---
+
 # 25th April to 13th May, 2022&#x20;
+
+<details>
+  <summary>Click to expand</summary>
 
 ## GftW Project Platform Development
 
@@ -25,26 +249,25 @@
   - Created gifs to illustrate various features
 ![landing-page-design](https://user-images.githubusercontent.com/13188366/168522803-b8e4d68a-5d25-4fb3-9842-cccac949b2cb.png)
 
-
-
 - Built Proof of concept for using the hand-drawn patterns as border around divs in a way that is responsive to different screen widths
 
 ![border-2](https://user-images.githubusercontent.com/13188366/168522825-0bac5e7c-08ce-4803-a00d-cab3903c4117.png)
 ![border-one](https://user-images.githubusercontent.com/13188366/168522827-27af66b7-0878-4ba7-ae9d-d1ef1e8c3d9f.png)
 
-
-
 ### Machine Learning :
 
-- [ ] Completed training models on all existing datasets for 3 languages
-- [ ] Evaluated the performance of trained models on the test dataset for all 3 labels&#x20;
-- [ ] Wrote script for domain adaptation
+- Completed training models on all existing datasets for 3 languages
+- Evaluated the performance of trained models on the test dataset for all 3 labels&#x20;
+- Wrote script for domain adaptation
 
+---
 
-
-
+---
 
 # 11th April - April 22, 2022
+
+<details>
+  <summary>Click to expand</summary>
 
 ## OGBV Project
 - Improved the core DOM parsing part of the code. With some assumptions, it should be able to quickly respond to changing DOM structure by modifying a line of code [here](https://github.com/tattle-made/OGBV/blob/main/browser%20extension/plugin/src/twitter/parser.js)
@@ -66,7 +289,14 @@
 ## Annotator
 - Created Wireframes for features related to administering and managing annotation projects using the Annotator.
 
+</details>
+---
+
+---
+
 # March 31, 2022 to April 9, 2022 (in person sprint)
+<details>
+  <summary>Click to expand</summary>
 
 ## Fact Checking Database:
 - pushed three new fact checking sites to production. Scraped historical data
@@ -82,9 +312,15 @@
 - Add support for ML model based categorizing tweets via an API call
 - Attempted to run approximate slur detection in the browser via pydiode but could not finish it in the time needed.
 - Setup Mace to measure annotator reliability
+</details>
+---
 
+---
 
 # March 7, 2022 to March 18 2022
+
+<details>
+  <summary>Click to expand</summary>
 
 ## Grant for Web Project
 - Created preliminary mock ups for the Monetization Psychological study.
@@ -104,8 +340,15 @@
 ## FastAPI Integration to HF Model
 - Added test script for testing user queries: https://github.com/tattle-made/OGBV/tree/main/FastAPI%20-%20OGBV
 
+</details>
+---
+
+---
 
 # Feb 22 2022 to March 4 2022
+
+<details>
+  <summary>Click to expand</summary>
 
 ## Allocation Automation
 - Added script for automating allocation and uploading to spreadsheet as a backup to annotation UI 
@@ -126,8 +369,14 @@
 
 ## Stress Tested the Annotation UI:
 - Added prompts to alert annotators about changes in annotation. 
+</details>
+---
+
+---
 
 # Dec 21 2021 to Jan 17 2022
+<details>
+  <summary>Click to expand</summary>
 
 ## Twitter Scraper
 - Updated the scraper with logging, inputs from file, until-since functionality, multi threading for scrapping simultaneously: https://github.com/tattle-made/OGBV/blob/main/Scrapers/Twitter/dev_twitterscraper_replies_until_since.py 
@@ -159,10 +408,14 @@ Fixed a bug on the annotation UI ([link](https://github.com/tattle-made/OGBV/com
 ## Fact checking database work
 - [Swastika](https://github.com/Swastikamohapatra) wrote scrapers for two fact checking sites that are currently under testing: https://github.com/tattle-made/factchecking-sites-scraper/tree/the-logical-indian
 
+</details>
 ---
 
 ---
 ## November 21 2021 to December 17 2021
+
+<details>
+  <summary>Click to expand</summary>
 
 - Updated the twitter scraper to scrap all the data fields(except *cashtags*) fetched by twint.
 - Added experiment notebooks for slur replacement methodology using *fuzzywuzzy* library,which uses *Levenstein distance* under the hood.
@@ -185,6 +438,7 @@ The Sprint is being tracked on Github Projects. Find the open tasks here - [Buil
 
 The first user story regarding token management has already been merged into the [main branch](https://github.com/tattle-made/kosh-v2/commit/31fd860c6289d36b77060deaffee7d32b23530f8] by [Guru Prasad](https://github.com/gpstrange)
 
+</details>
 ---
 
 ---
