@@ -219,7 +219,7 @@ Started domain adaptation experiments
 
 ---
 
-# 25th April to 13th May, 2022&#x20;
+# 25th April to 13th May, 2022
 
 <details>
   <summary>Click to expand</summary>
@@ -241,7 +241,7 @@ Started domain adaptation experiments
 - Build Fail Safe for Bad Network :  [tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour#41](https://github.com/tattle-made/Comparative-Study-of-Various-Incentives-and-their-Effect-on-Content-Sharing-Behaviour/issues/41 "Build fail safe for bad network")
 - Enabled and facilitated payment system to study participants using Razorpay
 
-# OGBV Project
+### OGBV Project
 
 - Coordinate with the Visual Designers
   - Finished Visual Design of Landing Page and User Guide
@@ -260,6 +260,7 @@ Started domain adaptation experiments
 - Evaluated the performance of trained models on the test dataset for all 3 labels&#x20;
 - Wrote script for domain adaptation
 
+</details>
 ---
 
 ---
