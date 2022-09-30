@@ -1,3 +1,21 @@
+# 19 September to 30 September 2022
+
+### Uli
+
+- Automated testing
+  - Created selenium scripts in order to test out censoring of tweets with slurs and those detected as ogbv on both Firefox and Chrome
+- Dashboard(todo bhargav)
+  - Added a "/dashboard" endpoint to uli - [PR Link](https://github.com/tattle-made/OGBV/pull/171)
+  - Added queries to return number of new users per week, number of posts archived per week and top archivers in a week
+
+### Viral Spiral
+
+- Architect Modules for UI Rendering (React), Communication (websocket) and State Management (recoil-js)
+
+### Gftw
+
+- Published first blog of project documentation via the Meshi Content Sharing write-up [on Tattle website](https://tattle.co.in/blog/content-creation-for-the-meshi-information-sharing-experiment)
+
 # 5 September to 16 September 2022
 
 ### Uli
