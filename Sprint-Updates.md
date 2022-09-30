@@ -16,6 +16,13 @@
 
 - Published first blog of project documentation via the Meshi Content Sharing write-up [on Tattle website](https://tattle.co.in/blog/content-creation-for-the-meshi-information-sharing-experiment)
 
+<be>
+
+
+---
+
+---
+
 # 5 September to 16 September 2022
 
 ### Uli
