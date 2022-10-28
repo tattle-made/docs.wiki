@@ -77,7 +77,7 @@
 - Published first blog of project documentation via the Meshi Content Sharing write-up [on Tattle website](https://tattle.co.in/blog/content-creation-for-the-meshi-information-sharing-experiment)
 
 
-
+</details>
 ---
 
 ---
@@ -100,7 +100,7 @@
 - Handed off final analysis data to team MP. On standby for data fidelity issues.
 
 
-
+</details>
 
 
 ---
@@ -135,7 +135,7 @@ Made progress on Quarter Planning and putting it into a Vision, Goal, Bets Initi
 - Starting off with Tattle Comms
 - Open Call on PoSH
 
-
+</details>
 
 ---
 
