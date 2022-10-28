@@ -10,7 +10,7 @@
 - Merged [Dockerfile](https://github.com/tattle-made/viral-spiral-backend/blob/main/Dockerfile "viral-spiral-backend/Dockerfile at main · tattle-made/viral-spiral-backend") and [docker-compose](https://github.com/tattle-made/viral-spiral-backend/blob/main/docker-compose.yml "viral-spiral-backend/docker-compose.yml at main · tattle-made/viral-spiral-backend") to master. Its now possible to run the viral spiral backend along with database via a single docker-compose command
 - Made more progress on fleshing out the modules related to UI, state management and socket and creating a relatively clear separation of concerns. End to end play through of the game is possible now. This includes loading dummy data, a creating  a room that multiple players can join. At present they are able to receive, pass or keep cards with one another. The user of super-powers like viral-spiral and encyclopaedia is pending.
 
-### oGBV ML Model
+### OGBV ML Model
 
 - Performed EDA on the annotated tweets dataset in order to clean it for publication and garner relevant insights
 
@@ -57,6 +57,9 @@
 
 # 19 September to 30 September 2022
 
+<details>
+  <summary>Click to expand</summary>
+
 ### Uli
 
 - Automated testing
@@ -81,6 +84,9 @@
 
 # 5 September to 16 September 2022
 
+<details>
+  <summary>Click to expand</summary>
+
 ### Uli
 
 - Reduced the size of ogbv-ml-rest docker by 60% and the time to reload the container again by a similar amount by using docker/k8 volumes&#x20.
@@ -103,7 +109,8 @@
 
 # 22nd August to 2nd September 2022
 
-
+<details>
+  <summary>Click to expand</summary>
 
 ## GftW
 
