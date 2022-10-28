@@ -1,3 +1,60 @@
+# 17 October to 28 October 2022
+
+### Uli
+
+- 4 demos done&#x20;
+- Added documentation for end to end testing and roadblocks on repository - [PR Link](https://github.com/tattle-made/OGBV/pull/193)
+
+### Viral Spiral
+
+- Merged [Dockerfile](https://github.com/tattle-made/viral-spiral-backend/blob/main/Dockerfile "viral-spiral-backend/Dockerfile at main · tattle-made/viral-spiral-backend") and [docker-compose](https://github.com/tattle-made/viral-spiral-backend/blob/main/docker-compose.yml "viral-spiral-backend/docker-compose.yml at main · tattle-made/viral-spiral-backend") to master. Its now possible to run the viral spiral backend along with database via a single docker-compose command
+- Made more progress on fleshing out the modules related to UI, state management and socket and creating a relatively clear separation of concerns. End to end play through of the game is possible now. This includes loading dummy data, a creating  a room that multiple players can join. At present they are able to receive, pass or keep cards with one another. The user of super-powers like viral-spiral and encyclopaedia is pending.
+
+### oGBV ML Model
+
+- Performed EDA on the annotated tweets dataset in order to clean it for publication and garner relevant insights
+
+<br>
+
+
+---
+
+---
+
+# In Person Sprint (10th October to 15th October 2022)
+
+### OGBV&#x20;
+
+- The docker compose pushed to ogbv-ml-rest can now load a backend for Uli locally
+- Added Selenium scripts in order to do end to end testing of Uli features namely the slur replacement, local archiving and oGBV banner - [Issue Link for Chrome](https://github.com/tattle-made/OGBV/issues/183) and [PR Link for Firefox](https://github.com/tattle-made/OGBV/pull/192)
+  - Eliminated the roadblock of loading local copies of extension using '--load-extension' command for chrome and 'web-ext' framework and 'install\_addon()' for firefox 
+  - Eliminated the roadblock of automatically getting the extension id in an instance of chrome and firefox
+ 
+
+
+<br>
+
+
+---
+
+---
+
+# One week sprint (3rd October to 7th October)
+
+### OGBV
+
+- Participated in Hacktoberfest
+  - Applied to be featured on the Github Social Impact blog. Final blog post here - [Volunteer on digital public goods for Hacktoberfest 2022!](https://socialimpact.github.com/insights/hacktoberfest2022-dpg-volunteer-opportunities/ "Volunteer on digital public goods for Hacktoberfest 2022!")
+  - Created issues for hacktoberfest participants - [Issues · tattle-made/OGBV](https://github.com/tattle-made/OGBV/issues?q=is%3Aissue+label%3Ahacktoberfest+ "Issues · tattle-made/OGBV")
+
+<br>
+
+
+---
+
+---
+
+
 # 19 September to 30 September 2022
 
 ### Uli
@@ -16,7 +73,6 @@
 
 - Published first blog of project documentation via the Meshi Content Sharing write-up [on Tattle website](https://tattle.co.in/blog/content-creation-for-the-meshi-information-sharing-experiment)
 
-<be>
 
 
 ---
@@ -37,7 +93,7 @@
 ### GftW
 - Handed off final analysis data to team MP. On standby for data fidelity issues.
 
-<br>
+
 
 
 
@@ -71,8 +127,6 @@ Made progress on Quarter Planning and putting it into a Vision, Goal, Bets Initi
 - Set up organizational calendar
 - Starting off with Tattle Comms
 - Open Call on PoSH
-
-<br>
 
 
 
