@@ -1,4 +1,43 @@
+
+
+
+# 31 October to 11 November 2022
+
+- 2 demos for Uli
+- GitHub project: finished document
+- Feminist ki Batti Jalao grant application
+- Sent out comments on Indian Telecom Bill, 2022 
+
+### Uli
+
+- Investigated Twitter API to find ways to bring the Uli experience to Mobile
+- Investigated the annotated tweets used to train the OGBV ML model by performing EDA, tested preliminary hypothesis useful towards publishing the data
+- Finalized a stable way to add multilingual data and change languages on the website
+  - [tattle-made/OGBV#162](https://github.com/tattle-made/OGBV/issues/162 "Language selection does not persist across route changes")
+- Setup metabase on our k8 cluster and created a WIP dashboard for Uli
+  - Dashboard URL - [Metabase](http://metabase.tattle.co.in/public/dashboard/09ed1341-3a55-47e7-bdb0-9df7ad05b4e7 "Metabase")
+
+### Viral Spiral
+
+- Setup automatic deploy for frontend - [viral-spiral-frontend/gh-pages.yml at main · tattle-made/viral-spiral-frontend](https://github.com/tattle-made/viral-spiral-frontend/blob/main/.github/workflows/gh-pages.yml "viral-spiral-frontend/gh-pages.yml at main · tattle-made/viral-spiral-frontend")
+
+  Currently the webpage is deployed at [Viral Spiral](https://tattle-made.github.io/viral-spiral-frontend/ "Viral Spiral")
+- Prototyped animations for card selection and passing/keeping card using react-spring
+
+<br>
+
+
+---
+
+---
+
+
+
 # 17 October to 28 October 2022
+
+
+<details>
+  <summary>Click to expand</summary>
 
 ### Uli
 
@@ -16,12 +55,16 @@
 
 <br>
 
-
+</details>
 ---
 
 ---
 
 # In Person Sprint (10th October to 15th October 2022)
+
+
+<details>
+  <summary>Click to expand</summary>
 
 ### OGBV&#x20;
 
@@ -34,7 +77,7 @@
 
 <br>
 
-
+</details>
 ---
 
 ---
