@@ -1,4 +1,21 @@
+# 14 November to 25 November 2022
 
+- GitHub prioritization matrix
+- Coordinated with hackshackers and MCA on misinfocon.&#x20;
+- Added the slur list and gitHub link to Uli website
+- Edit the Employee Handbook
+- Conduct book club meeting
+- Reach out to ICC members - conversation with Zainab, reach out to Sumati from MP
+- Created a page for Tattle on Itch
+- Emailed Illustrators
+
+
+<br>
+
+
+---
+
+---
 
 
 # 31 October to 11 November 2022
