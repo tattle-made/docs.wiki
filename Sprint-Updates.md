@@ -24,11 +24,6 @@
 - Added a reload button to enable easy refresh without leaving the room
 - Setup S3, Cloudfront and Route 53 configuration to host the game on the real domain - [Viral Spiral](https://viralspiral.net/ "Viral Spiral")&#x20;
 
-### OGBV
-
-- UNFPA talk
-- POV workshop
-- GitHub nearly finished the document.&#x20;
 
 
 <br>
