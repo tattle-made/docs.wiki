@@ -1,3 +1,43 @@
+# 28th Nov 2022 to 9th December 2022
+
+### Uli
+
+![uli-add-slur.png](https://github.com/tattle-made/docs/blob/master/assets/uli-add-slur.png)
+
+- Released v0.1.12&#x20;
+  - Users can now add a slur to their custom slur list by selecting a text and right clicking on it
+    - Release Notes - [Release Development Build : · tattle-made/OGBV](https://github.com/tattle-made/OGBV/releases/tag/v0.1.12 "Release Development Build : · tattle-made/OGBV")
+- Fixed issues in the release &#x20;
+  - Incorporated Github Action to Automate Release to Chrome and Firefox Stores
+    1. Chrome : [tattle-made/OGBV#73](https://github.com/tattle-made/OGBV/issues/73 "Setup Automated Deploy and Releases for Browser Extension to Chrome")
+    2. Firefox  : [tattle-made/OGBV#178](https://github.com/tattle-made/OGBV/issues/178 "Setup Automated Release to Firefox Extension Store")
+  - Verified that slur replacement was case insensitive for Uli
+
+### Viral Spiral
+
+![viral-spiral-ui.png](https://github.com/tattle-made/docs/blob/master/assets/viral-spiral-ui.png)
+
+- Addressed Latency Issues on the backend Server
+- UI Polish
+  - Added icons for affinities
+  - Show all user scors on screen, removed the hovering feature
+- Added a reload button to enable easy refresh without leaving the room
+- Setup S3, Cloudfront and Route 53 configuration to host the game on the real domain - [Viral Spiral](https://viralspiral.net/ "Viral Spiral")&#x20;
+
+### OGBV
+
+- UNFPA talk
+- POV workshop
+- GitHub nearly finished the document.&#x20;
+
+
+<br>
+
+
+---
+
+---
+
 # 14 November to 25 November 2022
 
 - GitHub prioritization matrix
