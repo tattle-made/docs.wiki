@@ -1,6 +1,17 @@
-# 20th February to 3rd March 2020
+# 20th March to 31st March 2023
 
-- Viral Spiral playtesting open calls
+&#x20;Viral Spiral \[[Project Board](https://github.com/orgs/tattle-made/projects/26/views/1 "Viral Spiral Playtest Feedback • tattle-made")]
+
+- [ ] Continued work on latency testing
+- [ ] Added new logic for scoring: [Maintain scores separately by dennyabrain · Pull Request...](https://github.com/tattle-made/viral-spiral-backend/pull/85 "Maintain scores separately by dennyabrain · Pull Request #85 · tattle-made/viral-spiral-backend")
+- [ ] Added logic to download images from the google sheet to the json data creator: [feat: added download image logic to xls\_to\_json by...](https://github.com/tattle-made/viral-spiral-backend/pull/87 "feat: added download image logic to xls_to_json by Bhargav-Dave · Pull Request #87 · tattle-made/viral-spiral-backend")
+- [ ] Ingested new card data to the json: [chore: updated cards.json with newly added cards by...](https://github.com/tattle-made/viral-spiral-backend/pull/88 "chore: updated cards.json with newly added cards by Bhargav-Dave · Pull Request #88 · tattle-made/viral-spiral-backend")
+- [ ] Progress updates now appear while waiting in the room creation lobby: [feat: send progress updates during create room. closes #53...](https://github.com/tattle-made/viral-spiral-backend/commit/f9807ac423c808e100434d220416d6b204868317 "feat: send progress updates during create room. closes #53 · tattle-made/viral-spiral-backend@f9807ac")
+- [ ] Cards are being shown in the Viral spiral UI: [feat: show card image on UI · tattle-made/viral-spiral-frontend@019e316](https://github.com/tattle-made/viral-spiral-frontend/commit/019e316d201369ff7e60c0c869e98bdb04cedd70 "feat: show card image on UI · tattle-made/viral-spiral-frontend@019e316")
+
+Uli
+
+- [ ] WIP on bringing the slur replacement and add slur to Uli features on the Web: [Added functionality to use slur replacement on web by...](https://github.com/tattle-made/OGBV/pull/238 "Added functionality to use slur replacement on web by Bhargav-Dave · Pull Request #238 · tattle-made/OGBV")
 
 <br>
 
@@ -8,7 +19,48 @@
 
 ---
 
+# 6th March to 17th March 2023
+
+Viral Spiral \[[Project Board](https://github.com/orgs/tattle-made/projects/26/views/1 "Viral Spiral Playtest Feedback • tattle-made")]
+
+- [ ] Added e2e testing files for the basic features of Viral Spiral: [added script to simulate game between 4 players by...](https://github.com/tattle-made/viral-spiral-backend/pull/66 "added script to simulate game between 4 players by Bhargav-Dave · Pull Request #66 · tattle-made/viral-spiral-backend")
+- [ ] Added documentation for e2e testing and deck generators: [docs: added rundowns of xls\_to\_json.py and deck generators...](https://github.com/tattle-made/viral-spiral-backend/pull/71 "docs: added rundowns of xls_to_json.py and deck generators first.py by Bhargav-Dave · Pull Request #71 · tattle-made/viral-spiral-backend"), [docs: updated documentation to include e2e testing by...](https://github.com/tattle-made/viral-spiral-backend/pull/67 "docs: updated documentation to include e2e testing by Bhargav-Dave · Pull Request #67 · tattle-made/viral-spiral-backend")
+- [ ] Created new deck generator logic:&#x20;
+  - [ ] Proof of concept: [feat: added new deck generator logic poc. Is related to #72...](https://github.com/tattle-made/viral-spiral-backend/pull/73 "feat: added new deck generator logic poc. Is related to #72 by Bhargav-Dave · Pull Request #73 · tattle-made/viral-spiral-backend")
+  - [ ] Adding logic for different types of cards: [fix: fixed conditions for various types of cards by...](https://github.com/tattle-made/viral-spiral-backend/pull/75 "fix: fixed conditions for various types of cards by Bhargav-Dave · Pull Request #75 · tattle-made/viral-spiral-backend")
+  - [ ] Removed the storyline variable and kept logic to increase draw pool with increasing TGB: [feat: added functionality to increase draw pool with tgb by...](https://github.com/tattle-made/viral-spiral-backend/pull/78 "feat: added functionality to increase draw pool with tgb by Bhargav-Dave · Pull Request #78 · tattle-made/viral-spiral-backend")
+- [ ] Performed latency testing for various features of Viral Spiral
+  <br>
+
+Uli
+
+- [ ] Using new parser after the changes in the Twitter DOM: [Rewrote existing parser with a new logic to detect tweets...](https://github.com/tattle-made/OGBV/pull/229 "Rewrote existing parser with a new logic to detect tweets by Bhargav-Dave · Pull Request #229 · tattle-made/OGBV")
+
+<br>
+
+---
+
+---
+
+# 20th February to 3rd March 2020
+
+<details>
+  <summary>Click to expand</summary>
+
+- Viral Spiral playtesting open calls
+
+<br>
+
+</details>
+
+---
+
+---
+
 # 6th February to 17th February 2023
+
+<details>
+  <summary>Click to expand</summary>
 
 Viral Spiral \[[Project Board](https://github.com/orgs/tattle-made/projects/26/views/1 "Viral Spiral Playtest Feedback • tattle-made")]
 
@@ -22,11 +74,16 @@ Viral Spiral \[[Project Board](https://github.com/orgs/tattle-made/projects/26/v
 
 <br>
 
+</details>
+
 ---
 
 ---
 
 # 23rd January to 3rd February 2023
+
+<details>
+  <summary>Click to expand</summary>
 
 Uli&#x20;
 
@@ -49,6 +106,8 @@ Viral Spiral
 - Met BMGF's India Director for Financial Inclusion
 
 <br>
+
+</details>
 
 ---
 
