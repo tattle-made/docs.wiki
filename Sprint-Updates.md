@@ -1,4 +1,91 @@
+# 29 May to 9 June
+
+- [ ] Resolved turn order bug in Viral Spiral Cancel power ([fix: turn order does not change when cancel is executed by...](https://github.com/tattle-made/viral-spiral-backend/pull/113 "fix: turn order does not change when cancel is executed by Bhargav-Dave · Pull Request #113 · tattle-made/viral-spiral-backend"))
+- [ ] Changed Cancel player mechanic and made voting optional ([feat: updated cancel to make voting an toggle-able feature...](https://github.com/tattle-made/viral-spiral-backend/pull/114 "feat: updated cancel to make voting an toggle-able feature by Bhargav-Dave · Pull Request #114 · tattle-made/viral-spiral-backend"))
+- [ ] ISOC Grant
+- [ ] Creation of misinfocon microsite: [Hello from Misinfocon India Docs | Misinfocon India Docs](https://tattle-made.github.io/misinfocon-india-docs/ "Hello from Misinfocon India Docs | Misinfocon India Docs")
+
+# 17 May to 26 May
+
+- [ ] Creation of misinfocon working groups
+- [ ] Mozilla DFL proposal
+- [ ] Uli authentication backend work
+
+# 1 May to 12 May
+
+<details>
+  <summary>Click to expand</summary>
+
+- [ ] Misinfocon
+- [ ] Creating the Viral Spiral Demo video
+
+<br>
+
+</details>
+
+---
+
+---
+
+# 17 April to 28 April
+
+<details>
+  <summary>Click to expand</summary>
+
+- [ ] Factshala application
+- [ ] Internews Proposal
+- [ ] Dataset (80% of the way there)
+- [ ] FLAME talk \m/
+
+Viral Spiral \[[Project Board](https://github.com/orgs/tattle-made/projects/26/views/1 "Viral Spiral Playtest Feedback • tattle-made")]
+
+- [ ] Added turn to fake UI to frontend ([feat: added turn to fake power button for users ·...](https://github.com/tattle-made/viral-spiral-frontend/commit/82ed51f7938fd9623615ae852f248be9ddd52058 "feat: added turn to fake power button for users · tattle-made/viral-spiral-frontend@82ed51f"))
+- [ ] Fixed turn to fake and cancel power related bugs ([Merge pull request #108 from Bhargav-Dave/feat/minor-fixes...](https://github.com/tattle-made/viral-spiral-backend/commit/6717dc65e1824f22fd82cc07aea030795b4cb237 "Merge pull request #108 from Bhargav-Dave/feat/minor-fixes · tattle-made/viral-spiral-backend@6717dc6"))
+
+<br>
+
+</details>
+
+---
+
+---
+
+# 3rd April to 14th April
+
+
+<details>
+  <summary>Click to expand</summary>
+
+&#x20;Viral Spiral \[[Project Board](https://github.com/orgs/tattle-made/projects/26/views/1 "Viral Spiral Playtest Feedback • tattle-made")]
+
+- [ ] Fix Mark as Fake
+  - [ ] [fix: updated xls\_to\_json to work with mark as fake ·...](https://github.com/tattle-made/viral-spiral-backend/commit/bee4d8bfa9da0e79f9722251a6f1a518853bfd4f "fix: updated xls_to_json to work with mark as fake · tattle-made/viral-spiral-backend@bee4d8b")
+  - [ ] [fix: made mark as fake syntactically correct ·...](https://github.com/tattle-made/viral-spiral-backend/commit/d63c87ff1e4708af16473b76bc615b83c7cfffbf "fix: made mark as fake syntactically correct · tattle-made/viral-spiral-backend@d63c87f")
+  - [ ] [fix: mark as fake does not invoke discard ·...](https://github.com/tattle-made/viral-spiral-backend/commit/366c9a28803676412e15faa5b1b9862010e86171 "fix: mark as fake does not invoke discard · tattle-made/viral-spiral-backend@366c9a2")
+- [ ] Fix Check Source for fake cards
+  - [ ] [fix: fake encyclopedia articles for fake cards ·...](https://github.com/tattle-made/viral-spiral-backend/commit/80b65e1794cd17e4af01b2fab71779361cfba1bb "fix: fake encyclopedia articles for fake cards · tattle-made/viral-spiral-backend@80b65e1")
+- [ ] Add unittests for special powers
+  - [ ] Encyclopedia Search
+    - [ ] &#x20;[feat: add remaining encyclopedia tests ·...](https://github.com/tattle-made/viral-spiral-backend/commit/303d37c85655a3696d82df690fa7098e1a50445b "feat: add remaining encyclopedia tests · tattle-made/viral-spiral-backend@303d37c")
+    - [ ] [feat: add remaining encyclopedia tests ·...](https://github.com/tattle-made/viral-spiral-backend/commit/303d37c85655a3696d82df690fa7098e1a50445b "feat: add remaining encyclopedia tests · tattle-made/viral-spiral-backend@303d37c")
+
+Uli
+
+- [ ] WIP exploration of ORY as an auth solution
+  - [ ] [Implement Ory \[WIP\] by duggalsu · Pull Request #242 · tattle-made/OGBV](https://github.com/tattle-made/OGBV/pull/242 "Implement Ory [WIP] by duggalsu · Pull Request #242 · tattle-made/OGBV")
+
+<br>
+
+</details>
+
+---
+
+---
+
 # 20th March to 31st March 2023
+
+<details>
+  <summary>Click to expand</summary>
 
 &#x20;Viral Spiral \[[Project Board](https://github.com/orgs/tattle-made/projects/26/views/1 "Viral Spiral Playtest Feedback • tattle-made")]
 
@@ -15,11 +102,16 @@ Uli
 
 <br>
 
+</details>
+
 ---
 
 ---
 
 # 6th March to 17th March 2023
+
+<details>
+  <summary>Click to expand</summary>
 
 Viral Spiral \[[Project Board](https://github.com/orgs/tattle-made/projects/26/views/1 "Viral Spiral Playtest Feedback • tattle-made")]
 
@@ -38,6 +130,7 @@ Uli
 
 <br>
 
+</details>
 ---
 
 ---
